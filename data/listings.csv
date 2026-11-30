@@ -1,0 +1,2001 @@
+listing_no,town,room_type,furnishing,rent_sgd_month,first_posted,date_collected,kw_race,kw_language,kw_religious_diet,kw_nationality
+1,Sembawang,Not stated,Fully Furnished,1400,2026-09-09,2026-09-18,False,False,False,False
+2,Kallang/Whampoa,Common Room,Fully Furnished,950,2026-09-18,2026-09-18,False,False,False,False
+3,Bukit Panjang,Not stated,Fully Furnished,800,2026-09-18,2026-09-18,False,False,False,False
+4,Bukit Panjang,Common Room,Partially Furnished,800,2026-09-18,2026-09-18,False,False,False,False
+5,Sengkang,Common Room,Fully Furnished,850,2026-08-09,2026-09-18,False,False,False,False
+6,Jurong West,Common Room,Fully Furnished,550,2026-09-18,2026-09-18,False,False,False,False
+7,Toa Payoh,Common Room,Partially Furnished,1200,2026-09-18,2026-09-18,False,False,False,False
+8,Tampines,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-18,2026-09-18,False,False,False,False
+9,Choa Chu Kang,Common Room,Fully Furnished,1000,2026-08-22,2026-09-18,False,False,False,False
+10,Tampines,Common Room,Fully Furnished,900,2026-09-18,2026-09-18,True,False,False,False
+11,Woodlands,Common Room,Fully Furnished,450,2026-09-06,2026-09-18,False,False,False,False
+12,Jurong West,Common Room,Fully Furnished,1100,2026-08-18,2026-09-18,False,False,False,False
+13,Sengkang,Not stated,Partially Furnished,1200,2026-09-10,2026-09-18,False,False,False,False
+14,Bedok,Common Room,Partially Furnished,1300,2026-09-03,2026-09-18,False,False,False,False
+15,Punggol,Common Room,Partially Furnished,850,2026-09-18,2026-09-18,False,False,False,False
+16,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1150,2026-09-18,2026-09-18,False,False,False,False
+17,Jurong West,Common Room,Fully Furnished,1100,2026-04-05,2026-09-18,False,False,False,False
+18,Jurong West,Common Room,Fully Furnished,1200,2025-12-14,2026-09-18,False,False,False,False
+19,Yishun,Not stated,Fully Furnished,800,2026-08-21,2026-09-18,False,False,False,False
+20,Clementi,Common Room,Fully Furnished,1100,2026-09-03,2026-09-18,False,False,False,False
+21,Sengkang,Common Room,Fully Furnished,850,2026-08-25,2026-09-18,False,False,False,False
+22,Woodlands,Common Room,Fully Furnished,800,2026-08-25,2026-09-18,False,False,False,False
+23,Sengkang,Master bedroom with ensuite bath,Fully Furnished,850,2026-09-18,2026-09-18,False,False,False,False
+24,Serangoon,Common Room,Fully Furnished,1100,2026-08-24,2026-09-18,False,False,False,False
+25,Bishan,Common Room,Fully Furnished,1250,2026-09-18,2026-09-18,False,False,False,False
+26,Bedok,Common Room,Fully Furnished,750,2026-09-18,2026-09-18,True,False,False,False
+27,Serangoon,Not stated,Fully Furnished,1050,2026-09-02,2026-09-18,False,False,False,False
+28,Serangoon,Master bedroom with ensuite bath,Fully Furnished,1300,2025-08-18,2026-09-18,False,False,False,False
+29,Bukit Panjang,Not stated,Fully Furnished,1000,2026-08-12,2026-09-18,False,False,False,False
+30,Geylang,Common Room,Fully Furnished,900,2026-07-05,2026-09-18,True,False,False,False
+31,Sengkang,Common Room,Fully Furnished,850,2026-06-14,2026-09-18,False,False,False,False
+32,Bedok,Master bedroom with ensuite bath,Fully Furnished,1250,2026-08-31,2026-09-18,False,False,False,False
+33,Tampines,Common Room,Fully Furnished,900,2026-09-18,2026-09-18,False,False,False,False
+34,Woodlands,Master bedroom with ensuite bath,Partially Furnished,1350,2026-09-16,2026-09-18,False,False,False,False
+35,Bukit Panjang,Common Room,Fully Furnished,1000,2026-09-18,2026-09-18,False,False,False,False
+36,Sengkang,Common Room,Fully Furnished,800,2026-04-13,2026-09-18,False,False,False,False
+37,Clementi,Not stated,Partially Furnished,800,2026-09-18,2026-09-18,True,True,False,False
+38,Hougang,Not stated,Partially Furnished,1300,2026-09-18,2026-09-18,False,True,False,False
+39,Jurong West,Common Room,Fully Furnished,1100,2026-09-18,2026-09-18,False,False,False,False
+40,Bukit Panjang,Not stated,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+41,Jurong West,Common Room,Partially Furnished,1200,2026-08-20,2026-09-18,False,False,False,False
+42,Central Area,Common Room,Fully Furnished,1400,2026-09-18,2026-09-18,False,False,False,False
+43,Yishun,Shared Room,Partially Furnished,500,2026-08-04,2026-09-18,False,False,False,False
+44,Queenstown,Common Room,Fully Furnished,1350,2026-09-18,2026-09-18,True,False,False,False
+45,Jurong West,Common Room,Fully Furnished,1100,2026-09-18,2026-09-18,False,False,False,False
+46,Bedok,Common Room,Fully Furnished,1100,2026-08-06,2026-09-18,False,False,False,False
+47,Woodlands,Common Room,Fully Furnished,1200,2026-09-18,2026-09-18,False,False,False,False
+48,Bukit Batok,Common Room,Fully Furnished,900,2026-09-06,2026-09-18,False,False,False,False
+49,Jurong West,Common Room,Partially Furnished,750,2026-09-18,2026-09-18,False,False,False,False
+50,Woodlands,Common Room,Fully Furnished,650,2026-08-24,2026-09-18,False,False,False,False
+51,Queenstown,Common Room,Fully Furnished,1100,2026-07-12,2026-09-18,False,False,False,False
+52,Clementi,Not stated,Fully Furnished,1100,2026-09-18,2026-09-18,False,False,False,False
+53,Tampines,Common Room,Fully Furnished,900,2026-08-26,2026-09-18,False,False,False,False
+54,Tampines,Common Room,Fully Furnished,900,2026-08-19,2026-09-18,True,False,False,False
+55,Pasir Ris,Common Room,Fully Furnished,950,2026-09-18,2026-09-18,False,False,False,False
+56,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1250,2026-08-12,2026-09-18,False,False,False,False
+57,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-18,2026-09-18,False,False,False,False
+58,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1400,2026-08-30,2026-09-18,False,False,False,False
+59,Central Area,Common Room,Fully Furnished,1600,2026-08-24,2026-09-18,False,False,False,False
+60,Bukit Merah,Master bedroom with ensuite bath,Unfurnished,2000,2022-08-21,2026-09-18,False,False,False,False
+61,Sengkang,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+62,Woodlands,Common Room,Partially Furnished,750,2026-09-13,2026-09-18,False,False,False,False
+63,Ang Mo Kio,Shared Room,Fully Furnished,500,2026-09-18,2026-09-18,False,False,False,False
+64,Hougang,Common Room,Fully Furnished,750,2026-05-10,2026-09-18,False,False,False,False
+65,Bedok,Master bedroom with ensuite bath,Fully Furnished,1800,2026-08-30,2026-09-18,False,False,False,False
+66,Bedok,Not stated,Fully Furnished,900,2026-08-27,2026-09-18,False,False,False,False
+67,Pasir Ris,Not stated,Fully Furnished,850,2026-08-30,2026-09-18,False,False,False,False
+68,Serangoon,Common Room,Fully Furnished,1000,2024-07-30,2026-09-18,False,False,False,False
+69,Bukit Merah,Common Room,Fully Furnished,1400,2026-07-28,2026-09-18,False,False,False,False
+70,Bukit Merah,Common Room,Fully Furnished,1700,2026-08-27,2026-09-18,False,False,False,False
+71,Tampines,Common Room,Fully Furnished,800,2026-08-09,2026-09-18,False,False,False,False
+72,Tampines,Common Room,Fully Furnished,1100,2026-07-12,2026-09-18,False,False,False,False
+73,Tampines,Common Room,Fully Furnished,1100,2026-06-29,2026-09-18,False,False,False,False
+74,Bishan,Common Room,Partially Furnished,1001,2026-09-13,2026-09-18,False,False,False,False
+75,Choa Chu Kang,Not stated,Fully Furnished,699,2026-09-15,2026-09-18,False,False,False,False
+76,Tampines,Common Room,Fully Furnished,900,2026-09-18,2026-09-18,False,False,False,False
+77,Pasir Ris,Common Room,Partially Furnished,950,2026-07-13,2026-09-18,False,False,False,False
+78,Tampines,Common Room,Fully Furnished,1000,2023-06-07,2026-09-18,False,False,False,False
+79,Toa Payoh,Master bedroom with ensuite bath,Fully Furnished,700,2026-04-29,2026-09-18,False,False,False,False
+80,Sengkang,Common Room,Fully Furnished,850,2026-08-20,2026-09-18,True,False,False,False
+81,Woodlands,Common Room,Fully Furnished,848,2026-09-18,2026-09-18,False,False,False,False
+82,Tampines,Master bedroom with ensuite bath,Partially Furnished,1650,2026-09-18,2026-09-18,False,False,False,False
+83,Jurong West,Common Room,Fully Furnished,850,2026-09-09,2026-09-18,False,False,False,False
+84,Jurong West,Common Room,Fully Furnished,750,2026-06-27,2026-09-18,False,False,False,True
+85,Hougang,Common Room,Fully Furnished,1000,2026-07-15,2026-09-18,True,False,False,False
+86,Clementi,Common Room,Fully Furnished,1199,2026-09-18,2026-09-18,True,False,False,False
+87,Jurong East,Common Room,Fully Furnished,1000,2026-07-27,2026-09-18,False,False,False,False
+88,Bedok,Common Room,Fully Furnished,1000,2026-09-05,2026-09-18,False,False,False,False
+89,Bedok,Common Room,Fully Furnished,1300,2026-09-03,2026-09-18,False,False,False,False
+90,Sengkang,Common Room,Fully Furnished,850,2026-09-18,2026-09-18,False,False,False,False
+91,Sengkang,Common Room,Fully Furnished,950,2026-09-18,2026-09-18,False,False,False,False
+92,Toa Payoh,Common Room,Fully Furnished,1000,2026-06-23,2026-09-18,False,False,False,False
+93,Clementi,Master bedroom with ensuite bath,Fully Furnished,1880,2026-08-20,2026-09-18,False,False,False,False
+94,Hougang,Common Room,Fully Furnished,1200,2026-03-06,2026-09-18,False,False,False,False
+95,Sembawang,Not stated,,800,2026-09-08,2026-09-18,False,False,False,False
+96,Yishun,Common Room,Fully Furnished,850,2026-09-18,2026-09-18,False,False,False,False
+97,Pasir Ris,Common Room,Fully Furnished,900,2026-09-07,2026-09-18,False,False,False,False
+98,Sengkang,Common Room,Fully Furnished,900,2026-07-16,2026-09-18,False,False,False,False
+99,Sengkang,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+100,Ang Mo Kio,Common Room,Fully Furnished,1300,2026-09-16,2026-09-18,False,False,False,False
+101,Yishun,Common Room,Fully Furnished,850,2026-05-17,2026-09-18,False,False,False,False
+102,Bukit Panjang,Common Room,Fully Furnished,750,2026-04-08,2026-09-18,False,False,False,False
+103,Choa Chu Kang,Common Room,Fully Furnished,800,2026-09-11,2026-09-18,False,False,False,False
+104,Bukit Panjang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-07-18,2026-09-18,False,False,False,False
+105,Hougang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-03-30,2026-09-18,False,False,False,False
+106,Hougang,Common Room,Fully Furnished,850,2026-05-02,2026-09-18,False,False,False,False
+107,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1200,2026-04-20,2026-09-18,False,False,False,False
+108,Choa Chu Kang,Common Room,Fully Furnished,450,2026-01-09,2026-09-18,True,False,False,False
+109,Choa Chu Kang,Common Room,Fully Furnished,800,2026-06-10,2026-09-18,False,False,False,False
+110,Queenstown,Common Room,Fully Furnished,1200,2026-09-18,2026-09-18,False,False,False,False
+111,Yishun,Common Room,Fully Furnished,750,2026-07-13,2026-09-18,False,False,False,False
+112,Bukit Panjang,Common Room,Fully Furnished,650,2026-07-18,2026-09-18,False,False,False,False
+113,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-18,2026-09-18,False,False,False,False
+114,Hougang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-06-09,2026-09-18,False,False,False,False
+115,Geylang,Common Room,Partially Furnished,1100,2026-04-06,2026-09-18,False,False,False,False
+116,Queenstown,Common Room,Fully Furnished,1000,2026-09-18,2026-09-18,True,False,False,False
+117,Toa Payoh,Common Room,Fully Furnished,500,2026-09-13,2026-09-18,True,False,False,False
+118,Bukit Merah,Not stated,Fully Furnished,1200,2026-09-11,2026-09-18,False,False,False,False
+119,Woodlands,Common Room,Fully Furnished,1090,2026-09-01,2026-09-18,False,False,False,False
+120,Toa Payoh,Common Room,Fully Furnished,490,2026-09-13,2026-09-18,False,False,False,False
+121,Serangoon,Common Room,Fully Furnished,700,2026-09-13,2026-09-18,False,False,False,False
+122,Woodlands,Common Room,Fully Furnished,750,2026-09-08,2026-09-18,False,False,False,False
+123,Kallang/Whampoa,Common Room,Fully Furnished,1180,2026-07-22,2026-09-18,False,False,False,False
+124,Ang Mo Kio,Common Room,Fully Furnished,850,2026-08-11,2026-09-18,False,False,False,False
+125,Toa Payoh,Not stated,Fully Furnished,1100,2026-09-12,2026-09-18,False,False,False,False
+126,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-06-26,2026-09-18,False,False,False,False
+127,Tampines,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+128,Kallang/Whampoa,Common Room,Fully Furnished,1200,2026-06-02,2026-09-18,False,False,False,False
+129,Pasir Ris,Common Room,Fully Furnished,700,2026-09-12,2026-09-18,False,False,False,False
+130,Sengkang,Shared Room,Partially Furnished,550,2026-09-18,2026-09-18,False,False,False,False
+131,Bedok,Common Room,Fully Furnished,900,2026-09-18,2026-09-18,False,False,False,False
+132,Serangoon,Common Room,Fully Furnished,900,2026-06-21,2026-09-18,False,False,False,False
+133,Pasir Ris,Common Room,Fully Furnished,1050,2026-09-18,2026-09-18,False,False,False,False
+134,Yishun,Common Room,Fully Furnished,450,2026-09-18,2026-09-18,False,False,False,False
+135,Sengkang,Common Room,Fully Furnished,1400,2026-09-05,2026-09-18,False,False,False,False
+136,Woodlands,Common Room,Fully Furnished,850,2026-07-29,2026-09-18,False,False,False,False
+137,Geylang,Not stated,Fully Furnished,1200,2026-08-21,2026-09-18,True,False,False,True
+138,Yishun,Common Room,Fully Furnished,1000,2026-06-02,2026-09-18,True,False,False,True
+139,Jurong West,Common Room,Fully Furnished,900,2026-04-21,2026-09-18,False,False,False,False
+140,Tampines,Common Room,Fully Furnished,950,2026-01-28,2026-09-18,False,False,False,False
+141,Tampines,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+142,Yishun,Common Room,Fully Furnished,700,2026-09-18,2026-09-18,False,False,False,False
+143,Queenstown,Common Room,Fully Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+144,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+145,Clementi,Common Room,Fully Furnished,1000,2026-08-12,2026-09-18,False,False,False,False
+146,Bukit Panjang,Master bedroom with ensuite bath,Fully Furnished,1400,2026-09-07,2026-09-18,False,False,False,False
+147,Pasir Ris,Common Room,Partially Furnished,999,2026-08-21,2026-09-18,False,False,False,False
+148,Tampines,Common Room,Partially Furnished,1080,2026-04-08,2026-09-18,False,False,False,False
+149,Queenstown,Common Room,Partially Furnished,1500,2026-09-16,2026-09-18,False,False,False,False
+150,Woodlands,Common Room,Fully Furnished,1000,2026-07-06,2026-09-18,False,False,False,False
+151,Hougang,Common Room,Fully Furnished,900,2026-08-18,2026-09-18,False,False,False,False
+152,Woodlands,Common Room,Partially Furnished,1000,2026-09-06,2026-09-18,False,False,False,False
+153,Woodlands,Not stated,,900,2026-09-06,2026-09-18,False,False,False,False
+154,Jurong East,Common Room,Fully Furnished,1000,2026-09-18,2026-09-18,False,False,False,False
+155,Jurong East,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-18,2026-09-18,False,False,False,False
+156,Geylang,Common Room,Fully Furnished,1200,2026-07-24,2026-09-18,False,False,False,False
+157,Tampines,Master bedroom with ensuite bath,Partially Furnished,1400,2026-09-18,2026-09-18,False,False,False,True
+158,Bishan,Common Room,Fully Furnished,950,2026-09-18,2026-09-18,False,False,False,False
+159,Jurong West,Common Room,Fully Furnished,1100,2026-09-18,2026-09-18,False,False,False,False
+160,Yishun,Common Room,Fully Furnished,700,2026-04-05,2026-09-18,False,False,False,False
+161,Yishun,Common Room,Fully Furnished,780,2026-09-06,2026-09-18,True,False,False,False
+162,Yishun,Not stated,Fully Furnished,850,2026-09-18,2026-09-18,True,False,False,False
+163,Toa Payoh,Common Room,Fully Furnished,1150,2026-08-05,2026-09-18,False,False,False,False
+164,Bukit Panjang,Not stated,Partially Furnished,800,2026-09-18,2026-09-18,False,False,False,False
+165,Choa Chu Kang,Common Room,Fully Furnished,900,2026-07-04,2026-09-18,False,False,False,False
+166,Choa Chu Kang,Common Room,Fully Furnished,750,2026-06-02,2026-09-18,True,False,False,False
+167,Bukit Panjang,Not stated,Fully Furnished,900,2026-09-18,2026-09-18,False,False,False,False
+168,Clementi,Not stated,,850,2026-09-18,2026-09-18,False,False,False,False
+169,Sengkang,Common Room,Fully Furnished,900,2026-06-17,2026-09-18,False,False,False,False
+170,Jurong West,Common Room,Partially Furnished,1000,2026-09-18,2026-09-18,False,False,False,True
+171,Ang Mo Kio,Not stated,Fully Furnished,1000,2026-09-18,2026-09-18,False,False,False,False
+172,Woodlands,Common Room,Partially Furnished,900,2026-08-24,2026-09-18,False,False,False,False
+173,Jurong West,Common Room,Partially Furnished,700,2026-09-18,2026-09-18,False,False,False,False
+174,Bukit Panjang,Not stated,Fully Furnished,700,2026-09-18,2026-09-18,False,False,False,False
+175,Jurong West,Common Room,Fully Furnished,999,2026-09-12,2026-09-18,False,False,False,False
+176,Central Area,Common Room,Fully Furnished,1300,2026-08-24,2026-09-18,False,False,False,False
+177,Kallang/Whampoa,Master bedroom with ensuite bath,Fully Furnished,1400,2026-09-16,2026-09-18,False,False,False,False
+178,Bukit Panjang,Common Room,Fully Furnished,800,2026-07-13,2026-09-18,False,False,True,False
+179,Clementi,Common Room,Fully Furnished,1400,2026-09-18,2026-09-18,False,False,False,False
+180,Jurong West,Common Room,Fully Furnished,1100,2026-08-04,2026-09-18,False,False,False,False
+181,Sembawang,Master bedroom with ensuite bath,Partially Furnished,1300,2026-08-18,2026-09-18,False,False,False,False
+182,Clementi,Common Room,Fully Furnished,1499,2026-09-15,2026-09-18,False,False,False,False
+183,Yishun,Common Room,Unfurnished,900,2026-06-21,2026-09-18,False,False,False,False
+184,Kallang/Whampoa,Common Room,Fully Furnished,1050,2026-09-18,2026-09-18,False,False,False,False
+185,Tampines,Shared Room,Fully Furnished,600,2026-09-18,2026-09-18,False,False,False,False
+186,Bedok,Common Room,Fully Furnished,900,2026-07-15,2026-09-18,False,False,False,True
+187,Bukit Panjang,Common Room,Fully Furnished,900,2026-08-03,2026-09-18,False,False,False,False
+188,Bedok,Not stated,Fully Furnished,1400,2026-09-18,2026-09-18,False,False,False,False
+189,Sengkang,Common Room,Fully Furnished,800,2026-07-31,2026-09-18,False,False,False,False
+190,Punggol,Common Room,Partially Furnished,800,2026-09-18,2026-09-18,False,False,False,False
+191,Serangoon,Common Room,Fully Furnished,1000,2026-04-26,2026-09-18,False,False,False,False
+192,Sengkang,Common Room,Fully Furnished,1000,2026-05-02,2026-09-18,False,False,False,False
+193,Hougang,Not stated,,1000,2026-09-18,2026-09-18,False,False,False,False
+194,Serangoon,Common Room,Fully Furnished,1000,2026-09-08,2026-09-18,False,False,False,False
+195,Geylang,Not stated,Partially Furnished,950,2026-09-18,2026-09-18,False,False,False,False
+196,Tampines,Common Room,Fully Furnished,850,2026-09-18,2026-09-18,False,False,False,False
+197,Geylang,Not stated,Partially Furnished,1000,2026-09-18,2026-09-18,False,False,False,False
+198,Kallang/Whampoa,Common Room,Fully Furnished,900,2026-09-18,2026-09-18,False,False,False,False
+199,Bukit Panjang,Master bedroom with ensuite bath,Fully Furnished,1100,2026-04-23,2026-09-18,False,False,False,False
+200,Hougang,Common Room,Partially Furnished,800,2026-07-17,2026-09-18,False,False,False,False
+201,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1000,2026-09-18,2026-09-18,False,False,False,False
+202,Jurong East,Common Room,Unfurnished,850,2026-09-18,2026-09-18,False,True,False,False
+203,Sembawang,Common Room,Partially Furnished,880,2026-06-01,2026-09-18,False,False,False,False
+204,Woodlands,Common Room,Fully Furnished,900,2026-09-18,2026-09-18,True,False,False,False
+205,Clementi,Common Room,Partially Furnished,1600,2026-08-17,2026-09-18,False,False,False,False
+206,Choa Chu Kang,Common Room,Fully Furnished,900,2026-09-18,2026-09-18,False,False,False,False
+207,Bukit Merah,Common Room,Fully Furnished,980,2026-09-17,2026-09-18,True,False,False,False
+208,Toa Payoh,Master bedroom with ensuite bath,Fully Furnished,1400,2026-09-14,2026-09-18,False,False,False,False
+209,Queenstown,Common Room,Partially Furnished,1200,2026-08-31,2026-09-18,False,False,False,False
+210,Geylang,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+211,Tampines,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+212,Central Area,Common Room,Fully Furnished,1000,2026-05-01,2026-09-18,False,False,False,False
+213,Jurong West,Common Room,Fully Furnished,870,2026-09-17,2026-09-18,True,False,False,True
+214,Toa Payoh,Common Room,Fully Furnished,1200,2026-08-20,2026-09-18,False,False,False,False
+215,Woodlands,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+216,Serangoon,Common Room,Fully Furnished,950,2026-08-25,2026-09-18,False,False,False,False
+217,Bukit Panjang,Not stated,Fully Furnished,750,2026-09-17,2026-09-18,True,False,False,True
+218,Jurong West,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+219,Sengkang,Common Room,Fully Furnished,1400,2026-09-17,2026-09-18,False,False,False,False
+220,Sengkang,Master bedroom with ensuite bath,Fully Furnished,1800,2026-09-17,2026-09-18,False,False,False,False
+221,Sengkang,Master bedroom with ensuite bath,Partially Furnished,1500,2026-09-17,2026-09-18,False,False,False,False
+222,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-17,2026-09-18,False,False,False,False
+223,Punggol,Common Room,Fully Furnished,780,2026-06-11,2026-09-18,False,False,False,False
+224,Jurong West,Common Room,Fully Furnished,2000,2026-09-17,2026-09-18,False,False,False,False
+225,Jurong West,Not stated,Partially Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+226,Kallang/Whampoa,Master bedroom with ensuite bath,Fully Furnished,3000,2026-09-17,2026-09-18,False,False,False,False
+227,Bukit Merah,Common Room,Fully Furnished,1100,2026-08-24,2026-09-18,True,False,False,True
+228,Sengkang,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+229,Tampines,Master bedroom with ensuite bath,Partially Furnished,1500,2026-09-17,2026-09-18,True,False,False,False
+230,Tampines,Common Room,Fully Furnished,1000,2026-09-08,2026-09-18,False,False,False,False
+231,Hougang,Not stated,Partially Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+232,Jurong West,Common Room,Partially Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+233,Bukit Batok,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-11,2026-09-18,False,False,True,False
+234,Jurong East,Common Room,Partially Furnished,1000,2026-09-17,2026-09-18,True,False,False,False
+235,Jurong East,Common Room,Partially Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+236,Hougang,Common Room,Fully Furnished,800,2026-08-20,2026-09-18,False,False,False,False
+237,Yishun,Not stated,Fully Furnished,850,2026-09-17,2026-09-18,True,False,False,False
+238,Jurong West,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+239,Bishan,Common Room,Partially Furnished,490,2026-09-17,2026-09-18,False,False,False,False
+240,Bishan,Master bedroom with ensuite bath,Partially Furnished,2100,2026-08-30,2026-09-18,False,False,False,False
+241,Clementi,Common Room,Fully Furnished,1100,2026-08-19,2026-09-18,False,False,False,False
+242,Woodlands,Common Room,Partially Furnished,850,2026-09-12,2026-09-18,False,False,False,False
+243,Sembawang,Not stated,Fully Furnished,790,2026-09-17,2026-09-18,True,False,False,True
+244,Choa Chu Kang,Common Room,Partially Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+245,Yishun,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-11,2026-09-18,False,False,False,False
+246,Serangoon,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+247,Jurong East,Common Room,Fully Furnished,1100,2026-03-09,2026-09-18,False,False,False,False
+248,Geylang,Master bedroom with ensuite bath,Fully Furnished,1850,2026-09-17,2026-09-18,False,False,False,False
+249,Sembawang,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+250,Punggol,Common Room,Fully Furnished,750,2025-12-21,2026-09-18,False,False,False,False
+251,Hougang,Common Room,Fully Furnished,1000,2026-08-31,2026-09-18,False,False,False,False
+252,Bukit Batok,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+253,Marine Parade,Not stated,Fully Furnished,1000,2026-09-17,2026-09-18,True,True,False,False
+254,Toa Payoh,Common Room,Fully Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+255,Geylang,Master bedroom with ensuite bath,Partially Furnished,1999,2026-09-17,2026-09-18,False,False,False,False
+256,Toa Payoh,Common Room,Fully Furnished,1600,2026-09-17,2026-09-18,False,False,False,False
+257,Jurong West,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+258,Queenstown,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+259,Tampines,Common Room,Fully Furnished,1100,2026-08-03,2026-09-18,False,False,False,False
+260,Punggol,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+261,Hougang,Common Room,Fully Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+262,Punggol,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+263,Woodlands,Common Room,Fully Furnished,850,2026-08-23,2026-09-18,False,False,False,False
+264,Hougang,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+265,Woodlands,Common Room,Partially Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+266,Hougang,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+267,Tampines,Common Room,Fully Furnished,700,2026-09-17,2026-09-18,False,False,False,False
+268,Tampines,Common Room,Fully Furnished,700,2026-09-17,2026-09-18,False,False,False,False
+269,Jurong East,Common Room,Fully Furnished,1300,2026-04-15,2026-09-18,False,False,False,False
+270,Tampines,Common Room,Fully Furnished,700,2026-09-17,2026-09-18,False,False,False,False
+271,Bukit Batok,Common Room,Fully Furnished,880,2026-06-15,2026-09-18,False,False,False,False
+272,Queenstown,Common Room,Fully Furnished,1150,2026-04-28,2026-09-18,False,False,False,False
+273,Jurong West,Common Room,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+274,Punggol,Common Room,Fully Furnished,900,2026-05-04,2026-09-18,False,False,False,False
+275,Queenstown,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+276,Kallang/Whampoa,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+277,Bedok,Common Room,Fully Furnished,1100,2026-09-17,2026-09-18,False,False,False,False
+278,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+279,Sengkang,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+280,Yishun,Not stated,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+281,Serangoon,Not stated,Fully Furnished,880,2026-09-17,2026-09-18,False,False,False,False
+282,Ang Mo Kio,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+283,Yishun,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+284,Sembawang,Common Room,Fully Furnished,1200,2026-07-02,2026-09-18,False,False,False,False
+285,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+286,Bukit Batok,Common Room,Fully Furnished,950,2026-06-01,2026-09-18,False,False,False,False
+287,Jurong East,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,True,False,False,False
+288,Ang Mo Kio,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+289,Bedok,Not stated,Fully Furnished,900,2026-09-17,2026-09-18,True,False,False,False
+290,Serangoon,Common Room,Fully Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+291,,Not stated,Fully Furnished,1350,2026-09-17,2026-09-18,False,False,False,False
+292,Jurong East,Master bedroom with ensuite bath,Fully Furnished,1000,2026-04-28,2026-09-18,False,False,False,False
+293,Choa Chu Kang,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+294,Sengkang,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+295,Pasir Ris,Master bedroom with ensuite bath,Fully Furnished,1900,2026-09-17,2026-09-18,False,False,False,False
+296,Jurong West,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+297,Jurong West,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+298,Hougang,Common Room,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+299,Sengkang,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+300,Tampines,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+301,Choa Chu Kang,Common Room,Fully Furnished,850,2025-11-05,2026-09-18,False,False,False,False
+302,Woodlands,Master bedroom with ensuite bath,Fully Furnished,1300,2026-08-27,2026-09-18,False,False,False,False
+303,Bukit Merah,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+304,Toa Payoh,Common Room,Fully Furnished,650,2026-09-17,2026-09-18,False,False,False,False
+305,Punggol,Common Room,Partially Furnished,1000,2026-07-11,2026-09-18,False,False,False,False
+306,Ang Mo Kio,Common Room,Fully Furnished,1150,2026-08-19,2026-09-18,False,False,False,False
+307,Woodlands,Master bedroom with ensuite bath,Partially Furnished,1500,2026-08-18,2026-09-18,False,False,False,False
+308,Toa Payoh,Common Room,Partially Furnished,1300,2026-09-17,2026-09-18,False,False,False,False
+309,Jurong West,Common Room,Partially Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+310,Jurong West,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+311,Woodlands,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+312,Jurong West,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+313,Bukit Batok,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+314,Hougang,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,True,True,False,False
+315,Yishun,Not stated,Partially Furnished,700,2026-09-17,2026-09-18,False,False,False,False
+316,Bishan,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+317,Choa Chu Kang,Common Room,Fully Furnished,900,2026-08-12,2026-09-18,False,False,False,False
+318,Yishun,Common Room,Fully Furnished,650,2026-09-17,2026-09-18,False,False,False,False
+319,Kallang/Whampoa,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-17,2026-09-18,False,False,False,False
+320,Sembawang,Common Room,Fully Furnished,800,2026-06-05,2026-09-18,False,False,False,False
+321,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+322,Punggol,Common Room,Partially Furnished,1000,2026-09-17,2026-09-18,False,False,False,True
+323,Choa Chu Kang,Common Room,Unfurnished,1000,2026-09-17,2026-09-18,False,False,False,True
+324,Choa Chu Kang,Master bedroom with ensuite bath,Unfurnished,1200,2026-09-17,2026-09-18,False,False,False,True
+325,Sengkang,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+326,Sembawang,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+327,Hougang,Common Room,Fully Furnished,700,2026-09-17,2026-09-18,True,False,False,False
+328,Yishun,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,True,False,False,False
+329,Jurong West,Common Room,Fully Furnished,1200,2026-08-13,2026-09-18,False,False,False,False
+330,Woodlands,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+331,Bukit Merah,Common Room,Fully Furnished,500,2026-09-17,2026-09-18,False,False,False,False
+332,Jurong West,Not stated,Fully Furnished,1000,2026-09-17,2026-09-18,True,False,False,False
+333,Yishun,Common Room,Fully Furnished,950,2026-09-14,2026-09-18,False,False,False,False
+334,Tampines,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,True
+335,Woodlands,Master bedroom with ensuite bath,Partially Furnished,1150,2026-09-17,2026-09-18,True,False,False,False
+336,Sembawang,Common Room,Fully Furnished,750,2026-08-28,2026-09-18,False,False,False,False
+337,Punggol,Common Room,Partially Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+338,Yishun,Not stated,Fully Furnished,1360,2026-09-17,2026-09-18,False,False,False,False
+339,Sembawang,Common Room,Fully Furnished,950,2026-03-17,2026-09-18,False,False,False,False
+340,Yishun,Not stated,Fully Furnished,880,2026-08-12,2026-09-18,False,False,False,False
+341,Toa Payoh,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+342,Punggol,Common Room,Fully Furnished,800,2026-07-28,2026-09-18,False,False,False,False
+343,Bukit Batok,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+344,Bukit Panjang,Common Room,Fully Furnished,485,2026-06-02,2026-09-18,False,False,False,False
+345,Choa Chu Kang,Common Room,Fully Furnished,900,2026-06-13,2026-09-18,True,True,False,False
+346,Toa Payoh,Common Room,Fully Furnished,550,2026-03-31,2026-09-18,False,False,False,False
+347,Sembawang,Not stated,Fully Furnished,800,2025-02-16,2026-09-18,False,True,True,False
+348,Woodlands,Common Room,Fully Furnished,900,2026-07-02,2026-09-18,False,False,False,False
+349,Yishun,Common Room,Fully Furnished,850,2026-06-29,2026-09-18,False,False,False,False
+350,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1800,2026-09-17,2026-09-18,False,False,False,False
+351,Yishun,Common Room,Fully Furnished,700,2026-08-14,2026-09-18,False,False,False,False
+352,Yishun,Common Room,Partially Furnished,800,2026-07-19,2026-09-18,False,False,False,False
+353,Sengkang,Not stated,Fully Furnished,900,2026-09-10,2026-09-18,False,False,False,False
+354,Bukit Batok,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,True,False,False,False
+355,Sengkang,Not stated,Fully Furnished,1100,2026-09-17,2026-09-18,False,False,False,False
+356,Bukit Merah,Common Room,Partially Furnished,980,2026-09-17,2026-09-18,False,False,False,False
+357,Clementi,Common Room,Fully Furnished,700,2026-09-08,2026-09-18,False,False,False,False
+358,Jurong East,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,True,False,False,False
+359,Woodlands,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+360,Jurong East,Common Room,Fully Furnished,850,2026-04-13,2026-09-18,False,False,False,False
+361,Queenstown,Common Room,Fully Furnished,1500,2026-07-22,2026-09-18,False,False,False,False
+362,Bukit Merah,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,True
+363,Bedok,Common Room,Fully Furnished,1100,2026-06-08,2026-09-18,False,False,False,False
+364,Ang Mo Kio,Shared Room,Fully Furnished,650,2026-09-11,2026-09-18,True,False,False,False
+365,Bukit Batok,Common Room,Partially Furnished,850,2025-12-04,2026-09-18,False,False,False,False
+366,Tampines,Master bedroom with ensuite bath,Fully Furnished,1600,2026-09-17,2026-09-18,False,False,False,False
+367,Choa Chu Kang,Master bedroom with ensuite bath,Partially Furnished,1000,2026-08-17,2026-09-18,False,False,False,False
+368,Toa Payoh,Not stated,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+369,Yishun,Common Room,Partially Furnished,900,2026-08-10,2026-09-18,False,False,False,False
+370,Jurong East,Common Room,Fully Furnished,1000,2026-07-26,2026-09-18,False,False,False,False
+371,Bukit Merah,Not stated,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+372,Bedok,Master bedroom with ensuite bath,Fully Furnished,1480,2026-09-17,2026-09-18,False,False,False,False
+373,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1600,2026-09-17,2026-09-18,False,False,False,True
+374,Jurong West,Common Room,Fully Furnished,900,2026-08-11,2026-09-18,False,False,False,False
+375,Sengkang,Common Room,Fully Furnished,900,2026-08-29,2026-09-18,False,False,False,False
+376,Jurong West,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+377,Yishun,Common Room,Fully Furnished,900,2026-07-24,2026-09-18,False,False,False,False
+378,Sengkang,Common Room,Fully Furnished,1150,2026-03-30,2026-09-18,False,False,False,False
+379,Sembawang,Not stated,Fully Furnished,700,2026-09-04,2026-09-18,True,False,False,False
+380,Choa Chu Kang,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+381,Choa Chu Kang,Common Room,Fully Furnished,750,2026-09-16,2026-09-18,False,False,False,False
+382,Bukit Batok,Not stated,Fully Furnished,1600,2026-08-14,2026-09-18,False,False,False,False
+383,Jurong West,Master bedroom with ensuite bath,Partially Furnished,1800,2026-09-15,2026-09-18,False,False,True,False
+384,Tampines,Common Room,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+385,Tampines,Master bedroom with ensuite bath,Fully Furnished,1800,2026-05-06,2026-09-18,False,False,False,False
+386,Jurong East,Master bedroom with ensuite bath,Partially Furnished,1500,2026-07-31,2026-09-18,False,False,False,False
+387,Tengah,Not stated,Fully Furnished,850,2026-09-10,2026-09-18,False,False,False,False
+388,Hougang,Common Room,Partially Furnished,600,2026-09-17,2026-09-18,False,False,False,False
+389,Hougang,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+390,Yishun,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+391,Jurong East,Common Room,Partially Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+392,Bukit Merah,Common Room,Fully Furnished,1200,2026-03-10,2026-09-18,False,False,False,False
+393,Bukit Merah,Common Room,Fully Furnished,1000,2026-05-26,2026-09-18,False,False,False,False
+394,Hougang,Common Room,Fully Furnished,950,2026-08-08,2026-09-18,False,False,False,False
+395,Geylang,Common Room,Partially Furnished,1200,2026-08-11,2026-09-18,True,False,False,False
+396,Sengkang,Common Room,Partially Furnished,900,2026-07-25,2026-09-18,True,False,False,False
+397,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+398,Jurong West,Not stated,Fully Furnished,1300,2026-08-20,2026-09-18,False,False,False,False
+399,Sembawang,Common Room,Partially Furnished,750,2026-08-13,2026-09-18,False,False,False,False
+400,Pasir Ris,Common Room,Partially Furnished,900,2026-08-15,2026-09-18,False,False,False,False
+401,Punggol,Not stated,Fully Furnished,800,2026-09-17,2026-09-18,True,False,False,False
+402,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1650,2026-09-17,2026-09-18,False,False,False,False
+403,Toa Payoh,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+404,Sembawang,Master bedroom with ensuite bath,Fully Furnished,1550,2026-09-17,2026-09-18,False,False,False,False
+405,Yishun,Common Room,Fully Furnished,950,2026-05-29,2026-09-18,False,False,False,False
+406,Sembawang,Common Room,Partially Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+407,Bukit Merah,Common Room,Fully Furnished,1100,2026-04-17,2026-09-18,False,False,False,False
+408,Hougang,Common Room,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+409,Woodlands,Common Room,Unfurnished,800,2026-09-17,2026-09-18,False,False,False,False
+410,Toa Payoh,Common Room,Fully Furnished,950,2026-02-04,2026-09-18,False,False,False,False
+411,Clementi,Not stated,Fully Furnished,1300,2026-09-17,2026-09-18,False,False,False,False
+412,Punggol,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,False,False,False,False
+413,Sengkang,Common Room,Partially Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+414,Clementi,Common Room,Fully Furnished,849,2026-09-17,2026-09-18,False,False,False,False
+415,Woodlands,Common Room,Fully Furnished,1000,2026-03-20,2026-09-18,False,False,False,False
+416,Bukit Batok,Common Room,Fully Furnished,899,2026-09-17,2026-09-18,False,False,False,True
+417,Choa Chu Kang,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+418,Bukit Batok,Common Room,Fully Furnished,500,2026-07-07,2026-09-18,False,False,False,False
+419,Bedok,Not stated,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+420,Jurong East,Common Room,Fully Furnished,1200,2026-08-01,2026-09-18,False,False,False,False
+421,Serangoon,Not stated,Partially Furnished,1400,2026-09-17,2026-09-18,False,False,False,False
+422,Clementi,Master bedroom with ensuite bath,Fully Furnished,1900,2026-09-17,2026-09-18,False,False,False,False
+423,Punggol,Not stated,Fully Furnished,1300,2026-09-17,2026-09-18,False,False,False,True
+424,Serangoon,Common Room,Fully Furnished,1000,2026-08-22,2026-09-18,False,False,False,False
+425,Bukit Panjang,Master bedroom with ensuite bath,Unfurnished,1800,2026-09-17,2026-09-18,False,False,False,False
+426,Jurong West,Not stated,Fully Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+427,Jurong East,Master bedroom with ensuite bath,Fully Furnished,1200,2026-08-01,2026-09-18,False,False,False,False
+428,Tampines,Not stated,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+429,Ang Mo Kio,Common Room,Unfurnished,700,2026-06-09,2026-09-18,True,True,False,False
+430,Queenstown,Common Room,Fully Furnished,1250,2026-09-17,2026-09-18,False,False,False,False
+431,Pasir Ris,Not stated,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+432,Jurong West,Common Room,Fully Furnished,1000,2026-08-01,2026-09-18,False,False,False,False
+433,Jurong West,Common Room,Partially Furnished,1100,2026-09-11,2026-09-18,False,False,False,False
+434,Jurong East,Common Room,Partially Furnished,899,2026-09-17,2026-09-18,False,False,False,False
+435,Sengkang,Not stated,Partially Furnished,820,2026-09-17,2026-09-18,False,False,False,False
+436,Sengkang,Common Room,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+437,Ang Mo Kio,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,True,False,False,False
+438,Woodlands,Common Room,Fully Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+439,Clementi,Common Room,Fully Furnished,880,2026-09-17,2026-09-18,False,False,False,False
+440,Serangoon,Common Room,Fully Furnished,900,2026-07-20,2026-09-18,False,False,False,False
+441,Sembawang,Common Room,Fully Furnished,1000,2026-05-30,2026-09-18,False,False,False,False
+442,Jurong West,Common Room,Fully Furnished,950,2026-07-29,2026-09-18,False,False,False,False
+443,Ang Mo Kio,Common Room,Fully Furnished,1100,2026-09-17,2026-09-18,False,True,False,False
+444,Hougang,Shared Room,Fully Furnished,880,2026-07-13,2026-09-18,False,False,False,False
+445,Hougang,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,True,False,False,False
+446,Sembawang,Common Room,Fully Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+447,Bishan,Common Room,Fully Furnished,1000,2026-07-21,2026-09-18,False,False,False,False
+448,Toa Payoh,Common Room,Fully Furnished,650,2026-09-17,2026-09-18,True,False,False,False
+449,Serangoon,Not stated,Fully Furnished,999,2026-09-17,2026-09-18,False,False,False,False
+450,Yishun,Master bedroom with ensuite bath,Partially Furnished,1450,2026-09-17,2026-09-18,False,False,False,False
+451,Geylang,Common Room,Fully Furnished,1000,2026-04-30,2026-09-18,False,False,False,False
+452,Sengkang,Common Room,Fully Furnished,1100,2026-09-09,2026-09-18,False,False,False,False
+453,Ang Mo Kio,Not stated,Fully Furnished,949,2026-09-17,2026-09-18,False,False,False,False
+454,Geylang,Common Room,Fully Furnished,1100,2026-09-04,2026-09-18,False,False,False,False
+455,Tampines,Not stated,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+456,Tampines,Shared Room,Fully Furnished,650,2026-09-17,2026-09-18,True,False,False,True
+457,Choa Chu Kang,Not stated,Fully Furnished,799,2026-09-17,2026-09-18,False,False,False,False
+458,Jurong West,Common Room,Fully Furnished,900,2026-02-28,2026-09-18,False,False,False,False
+459,Bedok,Not stated,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+460,Ang Mo Kio,Common Room,Fully Furnished,1300,2026-06-20,2026-09-18,False,False,False,False
+461,Tampines,Master bedroom with ensuite bath,Fully Furnished,1450,2026-09-17,2026-09-18,True,False,False,True
+462,Choa Chu Kang,Common Room,Partially Furnished,750,2026-09-17,2026-09-18,False,False,False,False
+463,Bukit Batok,Common Room,Fully Furnished,1088,2026-07-09,2026-09-18,False,False,False,False
+464,Sengkang,Common Room,Fully Furnished,950,2026-09-17,2026-09-18,False,False,False,False
+465,Bedok,Master bedroom with ensuite bath,Unfurnished,1499,2026-02-05,2026-09-18,False,False,False,False
+466,Woodlands,Common Room,Fully Furnished,750,2026-08-28,2026-09-18,False,False,False,False
+467,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-17,2026-09-18,True,False,False,False
+468,Bukit Batok,Common Room,Fully Furnished,1000,2026-06-30,2026-09-18,False,False,False,False
+469,Clementi,Common Room,Fully Furnished,1150,2026-09-17,2026-09-18,False,False,False,False
+470,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1800,2026-07-26,2026-09-18,False,False,False,False
+471,Toa Payoh,Common Room,Partially Furnished,1350,2026-08-04,2026-09-18,False,False,False,False
+472,Yishun,Common Room,Partially Furnished,800,2026-07-17,2026-09-18,False,False,False,False
+473,Bedok,Master bedroom with ensuite bath,Fully Furnished,1400,2026-09-17,2026-09-18,False,False,False,False
+474,Bedok,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+475,Punggol,Common Room,Fully Furnished,900,2026-08-23,2026-09-18,False,False,False,False
+476,Sengkang,Common Room,Partially Furnished,1100,2026-07-06,2026-09-18,False,False,False,False
+477,Bukit Merah,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+478,Bukit Panjang,Common Room,Fully Furnished,950,2026-04-13,2026-09-18,False,False,False,False
+479,Clementi,Master bedroom with ensuite bath,Fully Furnished,1350,2026-09-17,2026-09-18,False,False,False,False
+480,Central Area,Not stated,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+481,Toa Payoh,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,True,True,False,False
+482,Jurong West,Common Room,Fully Furnished,800,2026-06-24,2026-09-18,False,False,False,False
+483,Hougang,Common Room,Fully Furnished,900,2026-05-17,2026-09-18,False,False,False,False
+484,Choa Chu Kang,Common Room,Fully Furnished,850,2026-06-11,2026-09-18,False,False,False,False
+485,Serangoon,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-17,2026-09-18,False,False,False,False
+486,Ang Mo Kio,Common Room,Fully Furnished,980,2026-06-10,2026-09-18,False,False,False,False
+487,Woodlands,Not stated,Partially Furnished,600,2026-09-17,2026-09-18,False,False,False,False
+488,Woodlands,Common Room,Fully Furnished,550,2026-08-12,2026-09-18,False,False,False,False
+489,Serangoon,Master bedroom with ensuite bath,Fully Furnished,1250,2026-07-29,2026-09-18,False,False,False,False
+490,Jurong East,Common Room,Partially Furnished,1300,2026-09-17,2026-09-18,False,False,False,False
+491,Central Area,Common Room,Fully Furnished,2100,2026-09-17,2026-09-18,False,False,False,True
+492,Toa Payoh,Common Room,Fully Furnished,900,2026-09-05,2026-09-18,False,False,False,False
+493,Bukit Merah,Not stated,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+494,Hougang,Common Room,Partially Furnished,550,2026-08-18,2026-09-18,False,False,False,False
+495,Tampines,Common Room,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+496,Bukit Panjang,Common Room,Partially Furnished,950,2026-07-14,2026-09-18,False,False,False,False
+497,Choa Chu Kang,Common Room,Partially Furnished,800,2026-08-11,2026-09-18,False,False,False,False
+498,Tampines,Not stated,Partially Furnished,1000,2026-09-17,2026-09-18,False,False,False,True
+499,Punggol,Common Room,Fully Furnished,900,2025-11-09,2026-09-18,False,False,False,False
+500,Pasir Ris,Common Room,Fully Furnished,900,2026-07-03,2026-09-18,True,False,False,True
+501,Punggol,Common Room,Fully Furnished,900,2026-05-29,2026-09-18,False,False,False,False
+502,Sengkang,Common Room,Fully Furnished,850,2026-09-17,2026-09-18,False,False,False,False
+503,Woodlands,Common Room,Fully Furnished,850,2026-07-18,2026-09-18,False,False,False,False
+504,Yishun,Master bedroom with ensuite bath,Fully Furnished,1100,2026-07-24,2026-09-18,False,False,False,False
+505,Yishun,Common Room,Fully Furnished,550,2026-02-21,2026-09-18,False,False,False,False
+506,Choa Chu Kang,Common Room,Fully Furnished,900,2026-09-17,2026-09-18,True,False,False,False
+507,Ang Mo Kio,Shared Room,Partially Furnished,475,2026-09-17,2026-09-18,False,False,False,False
+508,Bukit Panjang,Common Room,Partially Furnished,1100,2026-07-25,2026-09-18,False,False,False,False
+509,Jurong East,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+510,Bedok,Common Room,Fully Furnished,600,2026-04-23,2026-09-18,False,False,False,False
+511,Choa Chu Kang,Common Room,Fully Furnished,680,2026-08-31,2026-09-18,False,False,False,True
+512,Yishun,Common Room,Fully Furnished,950,2026-08-01,2026-09-18,False,False,False,False
+513,Bukit Panjang,Not stated,Fully Furnished,980,2026-09-17,2026-09-18,True,False,False,False
+514,Hougang,Master bedroom with ensuite bath,Partially Furnished,2400,2026-09-17,2026-09-18,False,False,False,False
+515,Geylang,Common Room,Fully Furnished,1500,2026-09-17,2026-09-18,False,False,False,False
+516,Bukit Timah,Common Room,Fully Furnished,1050,2026-09-17,2026-09-18,False,False,False,False
+517,Bukit Batok,Common Room,Fully Furnished,1000,2026-09-17,2026-09-18,False,False,False,False
+518,Sengkang,Common Room,Fully Furnished,800,2026-09-17,2026-09-18,False,False,False,False
+519,Bedok,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-17,2026-09-18,False,False,False,False
+520,Hougang,Common Room,Fully Furnished,850,2026-03-02,2026-09-18,True,False,False,False
+521,Toa Payoh,Common Room,Fully Furnished,1150,2026-09-06,2026-09-18,False,False,False,False
+522,Toa Payoh,Common Room,Partially Furnished,650,2026-09-16,2026-09-18,False,False,False,False
+523,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1400,2026-02-06,2026-09-18,False,False,False,False
+524,Queenstown,Common Room,Fully Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+525,Marine Parade,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+526,Serangoon,Master bedroom with ensuite bath,Partially Furnished,1230,2026-05-22,2026-09-18,False,False,False,False
+527,Clementi,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,True,True,False,False
+528,Bukit Panjang,Common Room,Partially Furnished,850,2026-06-05,2026-09-18,False,False,False,False
+529,Bukit Merah,Common Room,Fully Furnished,1500,2026-09-16,2026-09-18,False,False,False,False
+530,Kallang/Whampoa,Common Room,Fully Furnished,700,2026-09-16,2026-09-18,False,False,False,True
+531,Kallang/Whampoa,Common Room,Fully Furnished,1300,2026-09-16,2026-09-18,False,False,False,True
+532,Bishan,Common Room,Fully Furnished,1200,2026-06-13,2026-09-18,False,False,False,False
+533,Kallang/Whampoa,Not stated,Fully Furnished,1050,2026-09-16,2026-09-18,False,True,False,False
+534,Tengah,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+535,Jurong West,Common Room,Fully Furnished,950,2026-09-16,2026-09-18,False,False,False,False
+536,Yishun,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+537,Bukit Batok,Not stated,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+538,Bedok,Common Room,Fully Furnished,1200,2026-04-16,2026-09-18,False,False,False,False
+539,Toa Payoh,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+540,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1400,2026-08-04,2026-09-18,False,False,False,False
+541,Pasir Ris,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+542,Choa Chu Kang,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+543,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1200,2026-06-11,2026-09-18,False,False,False,False
+544,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-08-29,2026-09-18,False,False,False,False
+545,Ang Mo Kio,Not stated,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+546,Tampines,Common Room,Partially Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+547,Bukit Merah,Common Room,Fully Furnished,1350,2026-09-16,2026-09-18,False,False,False,False
+548,Woodlands,Common Room,Fully Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+549,Tampines,Common Room,Fully Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+550,Bukit Merah,Not stated,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+551,Jurong West,Common Room,Fully Furnished,700,2026-09-16,2026-09-18,False,False,False,False
+552,Bukit Panjang,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+553,Ang Mo Kio,Shared Room,Fully Furnished,500,2026-09-16,2026-09-18,False,False,False,False
+554,Tampines,Not stated,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+555,Sembawang,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,True,False
+556,Central Area,Common Room,Fully Furnished,1300,2026-09-16,2026-09-18,False,False,False,False
+557,Yishun,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+558,Central Area,Common Room,Fully Furnished,1200,2026-08-28,2026-09-18,False,False,False,False
+559,Bedok,Common Room,Partially Furnished,1000,2026-06-29,2026-09-18,False,False,False,False
+560,Jurong East,Not stated,Fully Furnished,1850,2026-09-16,2026-09-18,False,False,False,False
+561,Woodlands,Common Room,Fully Furnished,800,2026-08-28,2026-09-18,False,False,False,False
+562,Bukit Batok,Not stated,Fully Furnished,750,2026-09-16,2026-09-18,True,False,False,False
+563,Toa Payoh,Common Room,Fully Furnished,950,2026-08-03,2026-09-18,False,False,False,False
+564,Hougang,Common Room,Partially Furnished,850,2025-12-26,2026-09-18,False,False,False,False
+565,Jurong West,Common Room,Fully Furnished,1000,2026-07-24,2026-09-18,False,False,False,False
+566,Punggol,Common Room,Fully Furnished,1050,2026-07-29,2026-09-18,True,True,False,False
+567,Punggol,Common Room,Partially Furnished,1200,2026-07-07,2026-09-18,True,True,False,False
+568,Clementi,Common Room,Fully Furnished,1300,2026-09-16,2026-09-18,False,False,False,False
+569,Yishun,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+570,Woodlands,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+571,Tampines,Not stated,Fully Furnished,2150,2026-09-16,2026-09-18,False,False,False,False
+572,Serangoon,Common Room,Fully Furnished,750,2026-07-22,2026-09-18,False,True,False,False
+573,Jurong East,Common Room,Fully Furnished,1200,2026-08-27,2026-09-18,False,False,False,False
+574,Punggol,Not stated,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+575,Bedok,Common Room,Partially Furnished,1200,2026-08-04,2026-09-18,False,False,False,False
+576,Tampines,Master bedroom with ensuite bath,Fully Furnished,1400,2026-09-16,2026-09-18,False,False,False,False
+577,Sengkang,Common Room,Partially Furnished,950,2026-09-16,2026-09-18,False,False,False,False
+578,Choa Chu Kang,Common Room,Fully Furnished,1100,2026-09-05,2026-09-18,False,False,False,False
+579,Woodlands,Common Room,Fully Furnished,820,2026-04-07,2026-09-18,False,False,False,False
+580,Choa Chu Kang,Common Room,Fully Furnished,850,2026-08-16,2026-09-18,False,False,False,False
+581,Bukit Batok,Common Room,Fully Furnished,780,2026-09-16,2026-09-18,False,False,False,False
+582,Serangoon,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+583,Marine Parade,Common Room,Fully Furnished,1100,2026-09-16,2026-09-18,False,False,False,True
+584,Jurong West,Common Room,Fully Furnished,680,2026-09-16,2026-09-18,True,True,False,False
+585,Serangoon,Common Room,Fully Furnished,850,2026-06-18,2026-09-18,True,False,False,False
+586,Choa Chu Kang,Common Room,Fully Furnished,1000,2026-06-18,2026-09-18,False,False,False,False
+587,Serangoon,Master bedroom with ensuite bath,Fully Furnished,1300,2026-02-09,2026-09-18,False,False,True,False
+588,Bedok,Common Room,Partially Furnished,1000,2026-06-01,2026-09-18,False,False,False,False
+589,Yishun,Common Room,Partially Furnished,800,2026-08-23,2026-09-18,False,False,False,False
+590,Bedok,Not stated,,500,2026-09-16,2026-09-18,True,False,False,True
+591,Punggol,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+592,Serangoon,Shared Room,Fully Furnished,550,2026-09-16,2026-09-18,False,False,False,False
+593,Bedok,Shared Room,Fully Furnished,550,2026-09-16,2026-09-18,False,False,False,False
+594,Hougang,Common Room,Fully Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+595,Toa Payoh,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+596,Hougang,Common Room,Partially Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+597,Sengkang,Master bedroom with ensuite bath,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+598,Kallang/Whampoa,Master bedroom with ensuite bath,Partially Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+599,Tampines,Not stated,Fully Furnished,900,2026-09-16,2026-09-18,True,False,False,False
+600,Punggol,Common Room,Fully Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+601,Woodlands,Common Room,Partially Furnished,800,2026-08-28,2026-09-18,False,False,False,False
+602,Bukit Panjang,Not stated,Fully Furnished,850,2026-09-16,2026-09-18,True,True,False,False
+603,Choa Chu Kang,Common Room,Fully Furnished,900,2026-08-21,2026-09-18,False,False,False,False
+604,Sengkang,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+605,Yishun,Master bedroom with ensuite bath,Fully Furnished,1300,2026-07-20,2026-09-18,False,False,False,False
+606,Woodlands,Not stated,Fully Furnished,1500,2026-09-16,2026-09-18,True,False,False,False
+607,Clementi,Common Room,Fully Furnished,1350,2026-09-16,2026-09-18,False,False,False,False
+608,Bukit Panjang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-07-14,2026-09-18,False,False,False,False
+609,Jurong West,Common Room,Fully Furnished,1000,2026-05-27,2026-09-18,False,False,False,False
+610,Kallang/Whampoa,Not stated,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+611,Bukit Panjang,Common Room,Fully Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+612,Yishun,Common Room,Fully Furnished,1099,2026-08-20,2026-09-18,False,False,False,False
+613,Woodlands,Common Room,Fully Furnished,700,2026-07-20,2026-09-18,False,False,False,False
+614,Punggol,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+615,Sembawang,Common Room,Unfurnished,1100,2026-08-25,2026-09-18,False,False,False,False
+616,Bukit Batok,Not stated,Fully Furnished,1400,2026-09-16,2026-09-18,False,False,False,False
+617,Yishun,Common Room,Fully Furnished,400,2025-11-23,2026-09-18,False,False,False,False
+618,Hougang,Common Room,Fully Furnished,900,2026-03-11,2026-09-18,False,False,False,False
+619,Bukit Panjang,Common Room,Fully Furnished,800,2026-07-10,2026-09-18,False,False,False,False
+620,Bukit Merah,Common Room,Fully Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+621,Jurong West,Master bedroom with ensuite bath,Partially Furnished,1400,2026-09-16,2026-09-18,False,False,False,False
+622,Central Area,Common Room,Fully Furnished,1600,2026-09-16,2026-09-18,False,False,False,False
+623,Jurong West,Common Room,Fully Furnished,800,2026-08-03,2026-09-18,False,False,False,False
+624,Jurong East,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-16,2026-09-18,False,False,False,False
+625,Ang Mo Kio,Not stated,Fully Furnished,980,2026-09-16,2026-09-18,False,False,False,False
+626,Bukit Batok,Common Room,Partially Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+627,Punggol,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+628,Punggol,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+629,Woodlands,Common Room,Fully Furnished,800,2026-07-22,2026-09-18,False,False,False,False
+630,Woodlands,Common Room,Fully Furnished,950,2026-09-16,2026-09-18,False,False,False,False
+631,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+632,Sengkang,Common Room,Fully Furnished,900,2026-07-31,2026-09-18,False,False,False,False
+633,Jurong East,Common Room,Fully Furnished,1100,2026-05-16,2026-09-18,False,False,False,False
+634,Yishun,Shared Room,Fully Furnished,500,2026-09-16,2026-09-18,False,False,False,False
+635,Geylang,Shared Room,Fully Furnished,375,2026-09-16,2026-09-18,True,True,False,False
+636,Jurong West,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+637,Geylang,Common Room,Fully Furnished,1300,2026-07-17,2026-09-18,False,False,False,False
+638,Tampines,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+639,Tampines,Common Room,Partially Furnished,850,2026-09-16,2026-09-18,True,False,False,False
+640,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1300,2026-07-21,2026-09-18,False,False,False,False
+641,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+642,Pasir Ris,Master bedroom with ensuite bath,Partially Furnished,1200,2026-03-21,2026-09-18,False,False,False,False
+643,Clementi,Common Room,Fully Furnished,1100,2026-07-18,2026-09-18,False,False,False,False
+644,Woodlands,Common Room,Fully Furnished,900,2026-03-23,2026-09-18,False,False,False,False
+645,Toa Payoh,Common Room,Partially Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+646,Clementi,Not stated,,800,2026-09-16,2026-09-18,False,False,False,False
+647,Bishan,Common Room,Partially Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+648,Jurong West,Common Room,Fully Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+649,Bukit Batok,Common Room,Fully Furnished,850,2025-12-22,2026-09-18,False,False,False,False
+650,Jurong West,Common Room,Partially Furnished,1000,2026-09-16,2026-09-18,True,False,False,False
+651,Choa Chu Kang,Common Room,Partially Furnished,700,2026-08-25,2026-09-18,False,False,False,False
+652,Queenstown,Common Room,Fully Furnished,1200,2026-08-21,2026-09-18,False,False,False,False
+653,Bukit Merah,Not stated,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+654,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-16,2026-09-18,True,False,False,False
+655,Bukit Merah,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+656,Ang Mo Kio,Common Room,Partially Furnished,700,2026-09-16,2026-09-18,False,False,False,False
+657,Bukit Batok,Master bedroom with ensuite bath,Partially Furnished,950,2026-09-16,2026-09-18,True,True,True,False
+658,Central Area,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+659,Woodlands,Common Room,Fully Furnished,780,2026-09-16,2026-09-18,False,False,False,False
+660,Tampines,Common Room,Fully Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+661,Tampines,Common Room,Partially Furnished,1300,2026-07-07,2026-09-18,False,False,False,False
+662,Woodlands,Common Room,Fully Furnished,900,2026-08-23,2026-09-18,False,False,False,False
+663,Ang Mo Kio,Not stated,Fully Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+664,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,899,2026-06-01,2026-09-18,False,False,False,False
+665,Tampines,Master bedroom with ensuite bath,Fully Furnished,1800,2026-08-15,2026-09-18,False,False,False,False
+666,Jurong West,Common Room,Fully Furnished,1000,2026-08-18,2026-09-18,False,False,False,False
+667,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+668,Bukit Batok,Common Room,Fully Furnished,950,2026-06-09,2026-09-18,False,False,False,False
+669,Bedok,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-16,2026-09-18,False,False,False,False
+670,Bukit Merah,Common Room,Fully Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+671,Queenstown,Common Room,Fully Furnished,1000,2026-03-09,2026-09-18,True,False,False,False
+672,Clementi,Master bedroom with ensuite bath,Fully Furnished,1350,2026-09-16,2026-09-18,False,False,False,False
+673,Sembawang,Common Room,Partially Furnished,920,2026-03-31,2026-09-18,False,False,False,False
+674,Woodlands,Not stated,Fully Furnished,850,2026-09-16,2026-09-18,True,False,False,False
+675,Woodlands,Common Room,Fully Furnished,880,2026-09-16,2026-09-18,True,False,False,False
+676,Yishun,Master bedroom with ensuite bath,Fully Furnished,1000,2026-08-14,2026-09-18,False,False,False,False
+677,Woodlands,Common Room,Fully Furnished,700,2026-07-26,2026-09-18,False,False,False,False
+678,Woodlands,Common Room,Fully Furnished,900,2026-06-07,2026-09-18,False,False,False,False
+679,Serangoon,Master bedroom with ensuite bath,Fully Furnished,1350,2026-09-16,2026-09-18,False,False,False,False
+680,Ang Mo Kio,Common Room,Fully Furnished,1300,2026-09-16,2026-09-18,True,False,False,False
+681,Bukit Batok,Not stated,Fully Furnished,1300,2026-09-16,2026-09-18,True,False,False,False
+682,Kallang/Whampoa,Common Room,Fully Furnished,1600,2026-08-06,2026-09-18,False,False,False,False
+683,Yishun,Master bedroom with ensuite bath,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+684,Pasir Ris,Master bedroom with ensuite bath,Fully Furnished,1350,2026-06-17,2026-09-18,False,False,False,False
+685,Choa Chu Kang,Common Room,Fully Furnished,700,2026-09-16,2026-09-18,False,False,False,False
+686,Bedok,Common Room,Fully Furnished,1100,2026-07-27,2026-09-18,False,False,False,False
+687,Punggol,Common Room,Fully Furnished,800,2026-08-26,2026-09-18,False,False,False,False
+688,Geylang,Common Room,Partially Furnished,1200,2026-08-26,2026-09-18,False,False,False,False
+689,Woodlands,Common Room,Partially Furnished,950,2026-07-06,2026-09-18,True,False,False,False
+690,Toa Payoh,Common Room,Partially Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+691,Sengkang,Not stated,Fully Furnished,950,2026-09-16,2026-09-18,True,False,False,True
+692,Serangoon,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,True,False,False,False
+693,Jurong East,Common Room,Fully Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+694,Tampines,Common Room,Partially Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+695,Tampines,Not stated,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+696,Jurong West,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+697,Pasir Ris,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+698,Choa Chu Kang,Common Room,Fully Furnished,999,2026-07-26,2026-09-18,False,False,True,False
+699,Ang Mo Kio,Common Room,Fully Furnished,1300,2026-09-16,2026-09-18,False,False,False,False
+700,Ang Mo Kio,Master bedroom with ensuite bath,Partially Furnished,1300,2026-09-16,2026-09-18,True,False,False,False
+701,Sengkang,Common Room,Fully Furnished,900,2026-08-12,2026-09-18,False,False,False,False
+702,Tampines,Master bedroom with ensuite bath,Fully Furnished,1150,2026-09-16,2026-09-18,False,False,False,False
+703,Bukit Batok,Common Room,Fully Furnished,850,2026-06-20,2026-09-18,False,False,False,False
+704,Bishan,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+705,Punggol,Common Room,Fully Furnished,1200,2026-04-28,2026-09-18,False,False,False,False
+706,Hougang,Common Room,Partially Furnished,750,2026-09-16,2026-09-18,False,False,False,False
+707,Choa Chu Kang,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+708,Yishun,Not stated,Fully Furnished,800,2026-09-16,2026-09-18,True,False,False,False
+709,Sengkang,Common Room,Partially Furnished,1600,2026-09-16,2026-09-18,False,False,False,False
+710,Hougang,Common Room,Fully Furnished,800,2026-09-09,2026-09-18,False,False,False,False
+711,Woodlands,Common Room,Fully Furnished,800,2026-08-19,2026-09-18,False,False,False,False
+712,Bedok,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-16,2026-09-18,False,False,False,False
+713,Bukit Merah,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+714,Hougang,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+715,Tampines,Common Room,Fully Furnished,700,2026-09-16,2026-09-18,False,False,False,False
+716,Woodlands,Common Room,Fully Furnished,600,2026-09-16,2026-09-18,True,False,False,False
+717,Bukit Batok,Common Room,Fully Furnished,850,2026-05-15,2026-09-18,False,False,False,False
+718,Jurong West,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+719,Queenstown,Not stated,Partially Furnished,950,2026-09-16,2026-09-18,False,False,False,False
+720,Central Area,Common Room,Fully Furnished,1800,2026-09-16,2026-09-18,False,False,False,False
+721,Jurong West,Common Room,Fully Furnished,1300,2026-09-16,2026-09-18,False,False,False,False
+722,Bukit Batok,Common Room,Fully Furnished,950,2026-09-16,2026-09-18,False,False,False,False
+723,Clementi,Common Room,Partially Furnished,1500,2026-07-03,2026-09-18,True,False,False,False
+724,Tampines,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+725,Ang Mo Kio,Common Room,Partially Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+726,Ang Mo Kio,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+727,Tampines,Master bedroom with ensuite bath,Partially Furnished,1500,2026-08-16,2026-09-18,True,False,False,True
+728,Ang Mo Kio,Common Room,Partially Furnished,1000,2026-06-03,2026-09-18,False,False,False,False
+729,Punggol,Common Room,Fully Furnished,1000,2026-01-25,2026-09-18,False,False,False,False
+730,Central Area,Master bedroom with ensuite bath,Fully Furnished,1100,2026-07-17,2026-09-18,False,False,False,False
+731,Jurong West,Common Room,Fully Furnished,1200,2026-09-07,2026-09-18,False,False,False,False
+732,Clementi,Common Room,Fully Furnished,1300,2026-07-15,2026-09-18,False,False,False,False
+733,Hougang,Common Room,Partially Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+734,Marine Parade,Common Room,Partially Furnished,1000,2026-04-13,2026-09-18,False,False,False,False
+735,Bukit Merah,Common Room,Fully Furnished,1350,2025-12-19,2026-09-18,False,False,False,False
+736,Woodlands,Master bedroom with ensuite bath,Partially Furnished,1000,2025-12-04,2026-09-18,False,False,False,False
+737,Tampines,Not stated,Fully Furnished,650,2026-09-16,2026-09-18,False,False,False,False
+738,Toa Payoh,Common Room,Fully Furnished,1200,2026-05-19,2026-09-18,True,False,False,False
+739,Clementi,Master bedroom with ensuite bath,Fully Furnished,1850,2026-08-31,2026-09-18,False,False,False,False
+740,Queenstown,Common Room,Fully Furnished,900,2026-09-04,2026-09-18,False,False,False,False
+741,Clementi,Master bedroom with ensuite bath,Fully Furnished,1200,2026-08-19,2026-09-18,False,False,False,False
+742,Clementi,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,True,False,False,False
+743,Serangoon,Common Room,Partially Furnished,1250,2026-09-16,2026-09-18,False,False,False,False
+744,Punggol,Common Room,Fully Furnished,500,2026-09-16,2026-09-18,False,False,False,False
+745,Bukit Merah,Common Room,Partially Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+746,Jurong West,Common Room,Fully Furnished,1250,2026-06-07,2026-09-18,False,True,False,False
+747,Ang Mo Kio,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+748,Jurong West,Common Room,Fully Furnished,950,2026-09-06,2026-09-18,False,False,False,False
+749,Ang Mo Kio,Common Room,Partially Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+750,Bukit Batok,Common Room,Fully Furnished,900,2026-09-16,2026-09-18,False,False,False,False
+751,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+752,Bukit Batok,Common Room,Partially Furnished,850,2026-07-31,2026-09-18,True,False,False,False
+753,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-08-26,2026-09-18,False,False,False,False
+754,Tampines,Common Room,Fully Furnished,950,2026-07-11,2026-09-18,True,False,False,False
+755,Bukit Merah,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+756,Clementi,Common Room,Fully Furnished,1100,2026-09-03,2026-09-18,False,False,False,False
+757,Bukit Batok,Not stated,Fully Furnished,750,2026-09-16,2026-09-18,False,False,False,False
+758,Sembawang,Not stated,Fully Furnished,750,2026-09-16,2026-09-18,False,False,False,False
+759,Kallang/Whampoa,Master bedroom with ensuite bath,Fully Furnished,1400,2026-08-14,2026-09-18,False,False,False,False
+760,Hougang,Common Room,Fully Furnished,800,2026-08-14,2026-09-18,False,False,False,False
+761,Bukit Panjang,Not stated,Fully Furnished,480,2026-09-16,2026-09-18,False,False,False,False
+762,Tengah,Common Room,Fully Furnished,900,2026-08-05,2026-09-18,False,False,False,False
+763,Tampines,Common Room,Fully Furnished,1000,2026-03-24,2026-09-18,False,False,False,False
+764,Hougang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-08-05,2026-09-18,False,False,False,False
+765,Toa Payoh,Common Room,Fully Furnished,850,2026-07-06,2026-09-18,False,False,False,False
+766,Bedok,Common Room,Fully Furnished,1200,2026-07-28,2026-09-18,False,False,False,False
+767,Sengkang,Common Room,Partially Furnished,900,2026-09-11,2026-09-18,False,False,False,False
+768,Choa Chu Kang,Common Room,Partially Furnished,900,2026-09-04,2026-09-18,False,False,False,False
+769,Yishun,Common Room,Fully Furnished,450,2026-09-16,2026-09-18,True,False,False,False
+770,Jurong West,Not stated,Fully Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+771,Jurong West,Common Room,Fully Furnished,1150,2026-05-18,2026-09-18,False,False,False,False
+772,Jurong West,Not stated,Fully Furnished,1200,2026-09-16,2026-09-18,True,False,False,False
+773,Clementi,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-16,2026-09-18,False,False,False,False
+774,Serangoon,Not stated,,950,2026-09-16,2026-09-18,False,False,False,False
+775,Toa Payoh,Common Room,Fully Furnished,1500,2026-08-01,2026-09-18,False,False,False,True
+776,Woodlands,Common Room,Fully Furnished,800,2026-07-22,2026-09-18,False,False,False,False
+777,Hougang,Not stated,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+778,Hougang,Common Room,Fully Furnished,1200,2026-08-14,2026-09-18,False,False,False,False
+779,Jurong West,Common Room,Fully Furnished,900,2026-08-23,2026-09-18,False,False,False,False
+780,Ang Mo Kio,Common Room,Fully Furnished,1050,2026-08-12,2026-09-18,False,False,False,False
+781,Tampines,Common Room,Partially Furnished,1200,2026-02-07,2026-09-18,False,False,False,False
+782,Geylang,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+783,Queenstown,Master bedroom with ensuite bath,Fully Furnished,1600,2026-08-05,2026-09-18,False,False,False,False
+784,Jurong East,Common Room,Fully Furnished,1000,2026-09-16,2026-09-18,False,False,False,False
+785,Pasir Ris,Common Room,Fully Furnished,800,2026-08-02,2026-09-18,False,False,False,False
+786,Kallang/Whampoa,Common Room,Unfurnished,1200,2026-09-16,2026-09-18,False,False,False,False
+787,Jurong West,Common Room,Fully Furnished,1100,2026-09-16,2026-09-18,False,False,False,False
+788,Sembawang,Common Room,Fully Furnished,850,2026-09-16,2026-09-18,True,False,False,False
+789,Bukit Panjang,Common Room,Fully Furnished,850,2026-09-16,2026-09-18,False,False,False,False
+790,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+791,Woodlands,Common Room,Fully Furnished,700,2026-08-25,2026-09-18,True,False,False,False
+792,Bedok,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+793,Geylang,Common Room,Fully Furnished,1200,2026-09-16,2026-09-18,False,False,False,False
+794,Tampines,Common Room,Fully Furnished,1000,2026-09-06,2026-09-18,False,False,False,False
+795,Punggol,Common Room,Fully Furnished,900,2026-07-23,2026-09-18,False,False,False,False
+796,Yishun,Common Room,Fully Furnished,800,2026-09-16,2026-09-18,False,False,False,False
+797,Clementi,Common Room,Fully Furnished,700,2026-09-11,2026-09-18,False,False,False,False
+798,Tampines,Common Room,Partially Furnished,900,2026-05-31,2026-09-18,False,False,False,False
+799,Hougang,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+800,Sembawang,Common Room,Fully Furnished,850,2026-08-28,2026-09-18,False,False,False,False
+801,Sembawang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-04,2026-09-18,False,False,False,False
+802,Central Area,Common Room,Fully Furnished,1600,2026-09-15,2026-09-18,False,False,False,False
+803,Hougang,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,True,False,False,False
+804,Jurong West,Master bedroom with ensuite bath,Partially Furnished,1450,2026-07-16,2026-09-18,False,True,False,False
+805,Woodlands,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+806,Woodlands,Common Room,Partially Furnished,900,2026-08-20,2026-09-18,False,False,False,False
+807,Choa Chu Kang,Common Room,Fully Furnished,800,2026-09-01,2026-09-18,False,False,False,False
+808,Yishun,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,True,False,False,False
+809,Bukit Panjang,Common Room,Partially Furnished,750,2026-06-23,2026-09-18,False,False,False,False
+810,Queenstown,Common Room,Fully Furnished,1200,2026-08-18,2026-09-18,False,False,False,False
+811,Clementi,Common Room,Fully Furnished,950,2026-05-29,2026-09-18,False,False,False,False
+812,Clementi,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+813,Woodlands,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+814,Bedok,Master bedroom with ensuite bath,Fully Furnished,1400,2026-07-09,2026-09-18,False,False,False,False
+815,Choa Chu Kang,Common Room,Fully Furnished,999,2026-08-13,2026-09-18,False,False,False,False
+816,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+817,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1000,2026-08-04,2026-09-18,False,False,False,False
+818,Hougang,Shared Room,Partially Furnished,500,2026-09-15,2026-09-18,False,False,False,False
+819,Ang Mo Kio,Common Room,Fully Furnished,1100,2026-09-15,2026-09-18,False,False,False,False
+820,Hougang,Common Room,Fully Furnished,980,2026-01-29,2026-09-18,False,False,False,False
+821,Bedok,Common Room,Fully Furnished,1100,2026-07-17,2026-09-18,False,False,False,False
+822,Jurong East,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-15,2026-09-18,False,True,False,False
+823,Bukit Panjang,Common Room,Partially Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+824,Yishun,Master bedroom with ensuite bath,Partially Furnished,1100,2026-07-03,2026-09-18,False,False,False,False
+825,Jurong East,Not stated,,800,2026-09-15,2026-09-18,False,False,False,False
+826,Ang Mo Kio,Common Room,Fully Furnished,950,2026-09-15,2026-09-18,False,False,False,False
+827,Bedok,Common Room,Fully Furnished,1000,2026-07-17,2026-09-18,False,False,False,False
+828,Bukit Panjang,Common Room,Fully Furnished,900,2026-09-08,2026-09-18,False,False,False,False
+829,Woodlands,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+830,Jurong West,Common Room,Fully Furnished,1000,2026-08-23,2026-09-18,False,False,False,False
+831,Sengkang,Common Room,Fully Furnished,750,2026-09-15,2026-09-18,False,False,False,True
+832,Ang Mo Kio,Common Room,Fully Furnished,790,2026-09-15,2026-09-18,False,False,False,False
+833,Punggol,Master bedroom with ensuite bath,Fully Furnished,1700,2026-09-15,2026-09-18,False,False,False,False
+834,Pasir Ris,Common Room,Fully Furnished,900,2026-08-13,2026-09-18,False,False,False,False
+835,Bukit Batok,Not stated,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+836,Choa Chu Kang,Common Room,Fully Furnished,650,2026-09-15,2026-09-18,False,False,False,False
+837,Sengkang,Not stated,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+838,Woodlands,Common Room,Fully Furnished,750,2026-09-15,2026-09-18,True,False,False,False
+839,Jurong West,Common Room,Fully Furnished,850,2026-07-01,2026-09-18,False,False,False,False
+840,Pasir Ris,Not stated,Fully Furnished,450,2026-09-15,2026-09-18,False,False,False,False
+841,Jurong West,Common Room,Fully Furnished,900,2026-06-11,2026-09-18,False,False,False,False
+842,Sengkang,Common Room,Fully Furnished,900,2026-06-22,2026-09-18,False,False,False,False
+843,Bukit Panjang,Not stated,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+844,Jurong East,Not stated,Fully Furnished,1500,2026-09-15,2026-09-18,True,False,False,False
+845,Tampines,Common Room,Fully Furnished,1100,2025-11-10,2026-09-18,False,False,False,False
+846,Bedok,Common Room,Fully Furnished,1000,2026-08-19,2026-09-18,False,False,False,False
+847,Bedok,Not stated,Fully Furnished,999,2026-09-15,2026-09-18,False,False,False,False
+848,Ang Mo Kio,Common Room,Fully Furnished,1050,2026-09-15,2026-09-18,False,False,False,False
+849,Clementi,Common Room,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+850,Jurong West,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+851,Choa Chu Kang,Common Room,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+852,Ang Mo Kio,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+853,Bukit Panjang,Common Room,Fully Furnished,550,2026-07-08,2026-09-18,False,False,False,False
+854,Choa Chu Kang,Shared Room,Fully Furnished,550,2025-12-04,2026-09-18,False,False,False,False
+855,Bedok,Common Room,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+856,Jurong East,Common Room,Fully Furnished,950,2026-09-15,2026-09-18,False,False,False,False
+857,Bukit Batok,Common Room,Partially Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+858,Jurong West,Common Room,Fully Furnished,900,2026-01-03,2026-09-18,False,False,False,False
+859,Jurong West,Not stated,Fully Furnished,500,2026-09-15,2026-09-18,False,False,False,False
+860,Jurong West,Common Room,Fully Furnished,550,2026-08-26,2026-09-18,False,False,False,False
+861,Geylang,Common Room,Fully Furnished,1800,2026-09-15,2026-09-18,False,False,False,False
+862,Bukit Merah,Common Room,Fully Furnished,1350,2026-06-10,2026-09-18,False,False,False,False
+863,Jurong West,Shared Room,Fully Furnished,450,2026-09-15,2026-09-18,False,False,False,False
+864,Tampines,Shared Room,Fully Furnished,550,2026-09-15,2026-09-18,False,False,False,False
+865,Toa Payoh,Common Room,Partially Furnished,1100,2026-09-15,2026-09-18,False,False,False,False
+866,Bukit Panjang,Not stated,Fully Furnished,500,2026-09-15,2026-09-18,False,False,False,False
+867,Pasir Ris,Common Room,Fully Furnished,750,2026-07-27,2026-09-18,False,False,False,False
+868,Hougang,Common Room,Fully Furnished,850,2026-09-09,2026-09-18,False,False,False,False
+869,Hougang,Common Room,Fully Furnished,850,2026-09-09,2026-09-18,False,False,False,False
+870,Ang Mo Kio,Common Room,Fully Furnished,1020,2026-09-10,2026-09-18,False,False,False,False
+871,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1100,2026-08-29,2026-09-18,True,False,False,False
+872,Bukit Panjang,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+873,Yishun,Common Room,Fully Furnished,2200,2026-09-15,2026-09-18,False,False,False,False
+874,Yishun,Shared Room,Fully Furnished,450,2026-09-15,2026-09-18,False,False,False,False
+875,Bedok,Common Room,Fully Furnished,1150,2026-09-15,2026-09-18,True,False,False,False
+876,Tampines,Master bedroom with ensuite bath,Fully Furnished,1350,2026-09-15,2026-09-18,False,False,False,False
+877,Toa Payoh,Common Room,Fully Furnished,650,2026-09-15,2026-09-18,False,False,False,False
+878,Jurong West,Common Room,Fully Furnished,800,2026-07-02,2026-09-18,False,False,False,False
+879,Bukit Batok,Not stated,,650,2026-09-15,2026-09-18,True,False,False,False
+880,Bukit Batok,Common Room,Fully Furnished,950,2026-08-01,2026-09-18,False,False,False,False
+881,Bukit Panjang,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+882,Toa Payoh,Common Room,Partially Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+883,Sembawang,Common Room,Fully Furnished,950,2026-09-15,2026-09-18,False,False,False,False
+884,Toa Payoh,Common Room,Fully Furnished,1200,2026-08-17,2026-09-18,False,False,False,False
+885,Bukit Merah,Common Room,Fully Furnished,1090,2026-09-15,2026-09-18,False,False,False,False
+886,Hougang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-04-04,2026-09-18,False,False,False,False
+887,Clementi,Common Room,Fully Furnished,1200,2026-03-10,2026-09-18,False,False,False,False
+888,Yishun,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+889,Yishun,Master bedroom with ensuite bath,Fully Furnished,1488,2026-06-11,2026-09-18,False,False,False,False
+890,Hougang,Common Room,Partially Furnished,900,2026-06-28,2026-09-18,False,False,False,False
+891,Tampines,Common Room,Fully Furnished,1100,2026-08-14,2026-09-18,False,False,False,False
+892,Bukit Batok,Common Room,Fully Furnished,1100,2026-09-15,2026-09-18,False,False,False,False
+893,Tampines,Master bedroom with ensuite bath,Fully Furnished,1600,2026-09-11,2026-09-18,False,False,False,False
+894,Bukit Panjang,Common Room,Fully Furnished,900,2026-08-17,2026-09-18,False,False,False,False
+895,Hougang,Master bedroom with ensuite bath,Fully Furnished,730,2026-09-15,2026-09-18,False,False,False,False
+896,Yishun,Common Room,Partially Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+897,Bedok,Common Room,Fully Furnished,950,2026-09-15,2026-09-18,False,False,False,False
+898,Sengkang,Common Room,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+899,Hougang,Common Room,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,True
+900,Sengkang,Not stated,Fully Furnished,980,2026-09-15,2026-09-18,True,False,False,True
+901,Bedok,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+902,Bishan,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+903,Toa Payoh,Master bedroom with ensuite bath,Partially Furnished,1200,2026-08-07,2026-09-18,False,False,False,False
+904,Jurong East,Common Room,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+905,Sengkang,Common Room,Fully Furnished,850,2026-09-03,2026-09-18,False,False,False,False
+906,Toa Payoh,Master bedroom with ensuite bath,Partially Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+907,Hougang,Master bedroom with ensuite bath,Fully Furnished,950,2026-07-31,2026-09-18,False,False,False,False
+908,Yishun,Common Room,Partially Furnished,1100,2026-08-17,2026-09-18,False,False,False,False
+909,Punggol,Common Room,Partially Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+910,Tampines,Common Room,Partially Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+911,Woodlands,Master bedroom with ensuite bath,Partially Furnished,1000,2026-08-25,2026-09-18,False,False,False,False
+912,Sembawang,Common Room,Fully Furnished,800,2026-04-23,2026-09-18,False,False,False,False
+913,Bedok,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+914,Jurong West,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+915,Bukit Batok,Common Room,Fully Furnished,1100,2026-07-24,2026-09-18,False,False,False,False
+916,Jurong West,Common Room,Fully Furnished,850,2026-08-16,2026-09-18,False,False,False,False
+917,Tampines,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-06,2026-09-18,False,False,False,False
+918,Jurong West,Not stated,Fully Furnished,750,2026-09-15,2026-09-18,False,False,False,False
+919,Bedok,Master bedroom with ensuite bath,Fully Furnished,1300,2026-08-25,2026-09-18,False,False,False,False
+920,Bukit Batok,Not stated,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+921,Kallang/Whampoa,Common Room,Fully Furnished,1300,2026-09-15,2026-09-18,False,False,False,False
+922,Kallang/Whampoa,Shared Room,Fully Furnished,450,2026-09-15,2026-09-18,False,False,False,False
+923,Hougang,Common Room,Partially Furnished,850,2026-08-27,2026-09-18,False,False,False,False
+924,Queenstown,Common Room,Fully Furnished,1300,2026-06-12,2026-09-18,False,False,False,False
+925,Yishun,Common Room,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+926,Sengkang,Not stated,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+927,Choa Chu Kang,Common Room,Partially Furnished,1080,2026-09-15,2026-09-18,False,False,False,False
+928,Toa Payoh,Not stated,Fully Furnished,500,2026-09-15,2026-09-18,False,False,False,True
+929,Punggol,Common Room,Partially Furnished,890,2026-07-26,2026-09-18,False,False,False,False
+930,Woodlands,Master bedroom with ensuite bath,Fully Furnished,2100,2026-09-15,2026-09-18,False,False,False,False
+931,Punggol,Common Room,Fully Furnished,1200,2026-08-23,2026-09-18,False,False,False,False
+932,Sembawang,Common Room,Fully Furnished,850,2026-09-08,2026-09-18,False,False,False,False
+933,Tampines,Common Room,Fully Furnished,750,2026-09-08,2026-09-18,False,False,False,False
+934,Bedok,Master bedroom with ensuite bath,Fully Furnished,1499,2026-09-15,2026-09-18,False,False,False,False
+935,Bukit Merah,Common Room,Partially Furnished,1350,2026-03-13,2026-09-18,False,False,False,False
+936,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-03-31,2026-09-18,False,False,False,False
+937,Sengkang,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+938,Woodlands,Not stated,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+939,Choa Chu Kang,Not stated,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+940,Serangoon,Common Room,Fully Furnished,900,2026-06-19,2026-09-18,False,False,False,False
+941,Clementi,Common Room,Fully Furnished,1800,2026-07-15,2026-09-18,False,False,False,False
+942,Clementi,Common Room,Fully Furnished,1500,2026-09-15,2026-09-18,False,False,False,False
+943,Choa Chu Kang,Common Room,Fully Furnished,900,2026-08-26,2026-09-18,False,False,False,False
+944,Jurong West,Not stated,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+945,Pasir Ris,Not stated,Fully Furnished,950,2026-09-15,2026-09-18,False,False,False,True
+946,Toa Payoh,Common Room,Partially Furnished,900,2026-02-05,2026-09-18,False,False,False,False
+947,Yishun,Common Room,Fully Furnished,550,2026-09-15,2026-09-18,False,False,False,False
+948,Bukit Panjang,Common Room,Fully Furnished,850,2026-03-05,2026-09-18,False,False,False,False
+949,Jurong East,Common Room,Fully Furnished,1180,2026-08-03,2026-09-18,False,False,False,False
+950,Sengkang,Common Room,Fully Furnished,650,2026-09-15,2026-09-18,False,False,False,False
+951,Choa Chu Kang,Common Room,Partially Furnished,650,2026-09-15,2026-09-18,False,False,False,False
+952,Serangoon,Not stated,Fully Furnished,1600,2026-09-15,2026-09-18,False,False,False,False
+953,Jurong East,Common Room,Fully Furnished,900,2026-08-08,2026-09-18,True,False,False,False
+954,Serangoon,Not stated,Partially Furnished,1100,2026-08-19,2026-09-18,False,False,False,False
+955,Bedok,Common Room,Partially Furnished,900,2026-05-04,2026-09-18,True,False,False,False
+956,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1600,2026-09-15,2026-09-18,False,False,False,False
+957,Yishun,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+958,Jurong West,Common Room,Fully Furnished,900,2026-06-11,2026-09-18,False,False,False,True
+959,Pasir Ris,Not stated,Partially Furnished,1100,2026-09-15,2026-09-18,False,False,False,False
+960,Sengkang,Common Room,Partially Furnished,1000,2026-03-17,2026-09-18,False,False,False,False
+961,Pasir Ris,Common Room,Fully Furnished,1099,2026-09-15,2026-09-18,False,False,False,False
+962,Punggol,Common Room,Partially Furnished,850,2026-08-21,2026-09-18,False,False,False,False
+963,Geylang,Common Room,Fully Furnished,1000,2026-08-02,2026-09-18,False,False,False,False
+964,Sengkang,Not stated,,900,2026-09-15,2026-09-18,False,False,False,False
+965,Kallang/Whampoa,Common Room,Partially Furnished,680,2026-09-02,2026-09-18,False,False,False,False
+966,Tampines,Common Room,Fully Furnished,1000,2026-08-25,2026-09-18,False,False,False,False
+967,Tampines,Not stated,Fully Furnished,900,2026-09-15,2026-09-18,True,True,False,False
+968,Tampines,Common Room,Fully Furnished,1200,2026-03-23,2026-09-18,False,False,False,False
+969,Hougang,Common Room,Fully Furnished,830,2026-05-11,2026-09-18,False,False,False,False
+970,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-08-04,2026-09-18,False,False,False,False
+971,Bishan,Common Room,Fully Furnished,900,2026-09-04,2026-09-18,False,False,False,False
+972,Toa Payoh,Common Room,Fully Furnished,1300,2026-09-04,2026-09-18,False,False,False,False
+973,Bukit Panjang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-13,2026-09-18,False,False,False,False
+974,Queenstown,Common Room,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,True
+975,Bedok,Common Room,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+976,Toa Payoh,Common Room,Fully Furnished,1000,2026-07-13,2026-09-18,False,False,False,False
+977,Jurong West,Common Room,Fully Furnished,1200,2026-08-18,2026-09-18,False,False,False,False
+978,Woodlands,Common Room,Fully Furnished,800,2026-04-17,2026-09-18,False,False,False,False
+979,Choa Chu Kang,Not stated,Partially Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+980,Woodlands,Not stated,Fully Furnished,630,2026-09-15,2026-09-18,False,False,False,False
+981,Choa Chu Kang,Common Room,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+982,Bedok,Common Room,Fully Furnished,1100,2026-08-10,2026-09-18,False,False,False,False
+983,Bukit Batok,Master bedroom with ensuite bath,Partially Furnished,1500,2026-09-02,2026-09-18,False,False,False,False
+984,Bukit Merah,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+985,Pasir Ris,Common Room,Fully Furnished,850,2026-09-15,2026-09-18,False,False,False,False
+986,Kallang/Whampoa,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+987,Bukit Batok,Master bedroom with ensuite bath,Fully Furnished,1600,2026-08-13,2026-09-18,False,False,False,False
+988,Hougang,Common Room,Partially Furnished,750,2026-09-15,2026-09-18,False,False,False,False
+989,Sembawang,Common Room,Fully Furnished,1000,2026-07-16,2026-09-18,True,False,True,False
+990,Hougang,Common Room,Fully Furnished,1100,2026-08-30,2026-09-18,True,False,False,False
+991,Jurong West,Common Room,Unfurnished,800,2026-09-15,2026-09-18,False,False,False,False
+992,Pasir Ris,Not stated,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+993,Sengkang,Not stated,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+994,Ang Mo Kio,Common Room,Fully Furnished,1500,2026-09-15,2026-09-18,True,False,False,True
+995,Bedok,Common Room,Fully Furnished,950,2026-08-29,2026-09-18,False,False,False,False
+996,Woodlands,Common Room,Fully Furnished,800,2026-07-14,2026-09-18,False,False,False,False
+997,Hougang,Master bedroom with ensuite bath,Fully Furnished,1350,2026-09-03,2026-09-18,False,False,False,False
+998,Tampines,Common Room,Fully Furnished,1100,2026-09-02,2026-09-18,False,False,False,False
+999,Tampines,Common Room,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+1000,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1600,2026-07-04,2026-09-18,False,False,False,False
+1001,Sembawang,Common Room,Partially Furnished,750,2026-09-10,2026-09-18,True,False,False,False
+1002,Yishun,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+1003,Sengkang,Common Room,Fully Furnished,850,2026-09-11,2026-09-18,False,False,False,False
+1004,Yishun,Common Room,Fully Furnished,1000,2026-07-20,2026-09-18,False,False,False,False
+1005,Queenstown,Common Room,Fully Furnished,1100,2026-05-16,2026-09-18,False,False,False,False
+1006,Clementi,Common Room,Fully Furnished,1350,2026-07-08,2026-09-18,False,False,False,True
+1007,Queenstown,Common Room,Fully Furnished,1500,2026-09-15,2026-09-18,False,False,False,True
+1008,Central Area,Master bedroom with ensuite bath,Partially Furnished,1800,2026-09-15,2026-09-18,False,False,False,False
+1009,Queenstown,Master bedroom with ensuite bath,Fully Furnished,1800,2026-09-15,2026-09-18,False,False,False,True
+1010,Kallang/Whampoa,Shared Room,Fully Furnished,650,2026-03-20,2026-09-18,True,False,False,False
+1011,Woodlands,Not stated,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+1012,Jurong East,Common Room,Partially Furnished,800,2026-09-15,2026-09-18,False,False,False,False
+1013,Tampines,Master bedroom with ensuite bath,Fully Furnished,1199,2026-09-15,2026-09-18,False,False,False,False
+1014,Bukit Merah,Common Room,Fully Furnished,1700,2026-08-20,2026-09-18,False,False,False,False
+1015,Bukit Batok,Not stated,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,True
+1016,Hougang,Common Room,Partially Furnished,900,2026-04-26,2026-09-18,False,False,False,False
+1017,Clementi,Not stated,,1000,2026-09-15,2026-09-18,True,False,False,True
+1018,Tampines,Master bedroom with ensuite bath,Fully Furnished,1600,2026-09-03,2026-09-18,False,False,False,False
+1019,Punggol,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-03,2026-09-18,False,False,False,False
+1020,Ang Mo Kio,Not stated,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+1021,Bedok,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+1022,Sengkang,Common Room,Fully Furnished,900,2026-08-09,2026-09-18,False,False,False,False
+1023,Bishan,Not stated,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+1024,Geylang,Common Room,Fully Furnished,1000,2026-08-11,2026-09-18,False,False,False,False
+1025,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-09-08,2026-09-18,False,False,False,False
+1026,Queenstown,Common Room,Fully Furnished,1250,2026-09-15,2026-09-18,False,False,False,False
+1027,Jurong East,Common Room,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+1028,Kallang/Whampoa,Common Room,Fully Furnished,1200,2026-06-18,2026-09-18,False,False,False,False
+1029,Bedok,Common Room,Fully Furnished,1000,2026-08-31,2026-09-18,False,False,False,False
+1030,Toa Payoh,Shared Room,Fully Furnished,500,2026-09-15,2026-09-18,False,False,False,False
+1031,Bedok,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+1032,Sengkang,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+1033,Bedok,Master bedroom with ensuite bath,Fully Furnished,1800,2026-09-10,2026-09-18,False,False,False,False
+1034,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,2000,2026-09-10,2026-09-18,False,False,False,False
+1035,Sengkang,Common Room,Fully Furnished,900,2026-08-28,2026-09-18,False,False,False,False
+1036,Sengkang,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+1037,Bishan,Not stated,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+1038,Yishun,Master bedroom with ensuite bath,Fully Furnished,1100,2026-09-15,2026-09-18,False,False,False,False
+1039,Hougang,Common Room,Fully Furnished,950,2026-07-21,2026-09-18,False,False,False,False
+1040,Hougang,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+1041,Jurong West,Common Room,Fully Furnished,950,2026-08-10,2026-09-18,False,False,False,False
+1042,Clementi,Common Room,Fully Furnished,1500,2026-08-11,2026-09-18,False,False,False,False
+1043,Toa Payoh,Common Room,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+1044,Queenstown,Common Room,Fully Furnished,1200,2026-09-10,2026-09-18,True,False,False,False
+1045,Bukit Panjang,Common Room,Fully Furnished,900,2026-07-07,2026-09-18,False,False,False,False
+1046,Woodlands,Common Room,Fully Furnished,900,2026-05-04,2026-09-18,False,False,False,False
+1047,Kallang/Whampoa,Not stated,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+1048,Bukit Panjang,Master bedroom with ensuite bath,Partially Furnished,1600,2026-09-15,2026-09-18,True,False,False,False
+1049,Choa Chu Kang,Common Room,Fully Furnished,880,2026-09-03,2026-09-18,False,False,False,False
+1050,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-03,2026-09-18,False,False,False,False
+1051,Clementi,Common Room,Fully Furnished,1200,2026-09-15,2026-09-18,False,False,False,False
+1052,Bukit Merah,Common Room,Fully Furnished,650,2026-08-10,2026-09-18,False,False,False,False
+1053,Hougang,Common Room,Fully Furnished,900,2026-09-04,2026-09-18,False,False,False,False
+1054,Jurong West,Common Room,Fully Furnished,900,2026-06-13,2026-09-18,False,False,False,False
+1055,Serangoon,Not stated,Fully Furnished,1100,2026-09-15,2026-09-18,False,False,False,False
+1056,Geylang,Master bedroom with ensuite bath,Fully Furnished,1500,2026-07-09,2026-09-18,False,False,False,False
+1057,Jurong East,Not stated,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+1058,Woodlands,Not stated,Fully Furnished,700,2026-09-15,2026-09-18,True,False,False,False
+1059,Choa Chu Kang,Common Room,Fully Furnished,1050,2026-07-19,2026-09-18,False,False,False,False
+1060,Tampines,Not stated,Partially Furnished,950,2026-09-15,2026-09-18,False,False,True,False
+1061,Hougang,Common Room,Fully Furnished,880,2026-09-15,2026-09-18,False,False,False,False
+1062,Choa Chu Kang,Common Room,Fully Furnished,800,2026-08-28,2026-09-18,False,False,False,False
+1063,Toa Payoh,Common Room,Fully Furnished,950,2026-05-17,2026-09-18,False,False,False,False
+1064,Hougang,Common Room,Fully Furnished,800,2026-04-09,2026-09-18,False,False,False,False
+1065,Punggol,Common Room,Fully Furnished,750,2026-03-15,2026-09-18,False,False,False,False
+1066,Geylang,Common Room,Partially Furnished,900,2026-09-07,2026-09-18,True,False,False,False
+1067,Serangoon,Common Room,Fully Furnished,900,2026-09-15,2026-09-18,False,False,False,False
+1068,Jurong West,Master bedroom with ensuite bath,Partially Furnished,1500,2026-07-23,2026-09-18,False,False,False,False
+1069,Kallang/Whampoa,Common Room,Fully Furnished,1200,2026-08-22,2026-09-18,False,False,False,False
+1070,Geylang,Not stated,Partially Furnished,850,2026-09-15,2026-09-18,True,False,False,False
+1071,Bukit Batok,Common Room,Fully Furnished,950,2026-08-26,2026-09-18,False,False,False,False
+1072,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-09-15,2026-09-18,False,False,False,False
+1073,Woodlands,Common Room,Fully Furnished,800,2026-09-15,2026-09-18,False,False,False,True
+1074,Marine Parade,Common Room,Fully Furnished,1000,2026-09-10,2026-09-18,False,False,False,False
+1075,Bukit Batok,Common Room,Fully Furnished,880,2026-09-15,2026-09-18,False,False,False,False
+1076,Toa Payoh,Master bedroom with ensuite bath,Partially Furnished,1500,2026-09-15,2026-09-18,False,False,False,False
+1077,Punggol,Not stated,,1200,2026-09-15,2026-09-18,False,False,False,False
+1078,Hougang,Common Room,Fully Furnished,1100,2026-06-19,2026-09-18,False,False,False,False
+1079,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1400,2026-01-22,2026-09-18,False,False,False,False
+1080,Clementi,Common Room,Fully Furnished,1550,2026-08-31,2026-09-18,False,False,False,False
+1081,Yishun,Master bedroom with ensuite bath,Fully Furnished,1050,2026-08-04,2026-09-18,False,False,True,False
+1082,Hougang,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1083,Bishan,Common Room,Fully Furnished,1100,2026-09-07,2026-09-18,False,False,False,False
+1084,Marine Parade,Common Room,Partially Furnished,1000,2026-08-31,2026-09-18,False,False,False,False
+1085,Bedok,Common Room,Fully Furnished,1050,2026-09-01,2026-09-18,False,False,False,False
+1086,Jurong West,Common Room,Fully Furnished,1150,2026-09-14,2026-09-18,False,False,False,False
+1087,Toa Payoh,Common Room,Fully Furnished,1200,2026-06-06,2026-09-18,False,False,False,False
+1088,Sengkang,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1089,Sembawang,Common Room,Partially Furnished,950,2026-08-25,2026-09-18,False,False,False,False
+1090,Geylang,Common Room,Partially Furnished,1100,2026-05-05,2026-09-18,False,False,False,False
+1091,Bukit Merah,Common Room,Partially Furnished,1250,2026-08-11,2026-09-18,False,False,False,False
+1092,Jurong West,Common Room,Partially Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1093,Sengkang,Common Room,Fully Furnished,800,2026-07-15,2026-09-18,False,False,False,False
+1094,Bukit Batok,Master bedroom with ensuite bath,Fully Furnished,1800,2026-09-14,2026-09-18,False,False,False,False
+1095,Queenstown,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1096,Punggol,Master bedroom with ensuite bath,Fully Furnished,950,2026-08-26,2026-09-18,True,False,False,False
+1097,Yishun,Common Room,Partially Furnished,1000,2026-08-03,2026-09-18,False,False,False,False
+1098,Toa Payoh,Common Room,Unfurnished,625,2026-08-11,2026-09-18,False,False,False,False
+1099,Choa Chu Kang,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1100,Bukit Panjang,Common Room,Partially Furnished,700,2026-09-14,2026-09-18,False,False,False,False
+1101,Bukit Panjang,Common Room,Fully Furnished,850,2026-06-02,2026-09-18,False,False,False,False
+1102,Tampines,Common Room,Fully Furnished,700,2026-09-14,2026-09-18,False,False,False,False
+1103,Marine Parade,Not stated,Partially Furnished,1100,2026-09-14,2026-09-18,False,False,False,False
+1104,Woodlands,Master bedroom with ensuite bath,Fully Furnished,1300,2026-08-10,2026-09-18,False,False,False,False
+1105,Yishun,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1106,Kallang/Whampoa,Common Room,Fully Furnished,900,2026-09-01,2026-09-18,False,True,False,False
+1107,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-14,2026-09-18,True,False,False,False
+1108,Jurong East,Master bedroom with ensuite bath,Partially Furnished,1500,2026-09-14,2026-09-18,False,False,False,False
+1109,Hougang,Common Room,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1110,Bukit Panjang,Common Room,Fully Furnished,800,2026-02-09,2026-09-18,False,False,False,False
+1111,Hougang,Common Room,Fully Furnished,750,2026-07-22,2026-09-18,True,False,False,False
+1112,Choa Chu Kang,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1113,Bukit Panjang,Common Room,Fully Furnished,850,2026-07-28,2026-09-18,False,False,False,False
+1114,Tampines,Master bedroom with ensuite bath,Fully Furnished,1500,2026-07-08,2026-09-18,True,False,False,True
+1115,Choa Chu Kang,Common Room,Fully Furnished,750,2026-07-24,2026-09-18,False,False,False,False
+1116,Yishun,Common Room,Partially Furnished,899,2026-09-14,2026-09-18,False,False,True,False
+1117,Hougang,Common Room,Fully Furnished,1050,2026-09-01,2026-09-18,False,False,False,False
+1118,Sengkang,Common Room,Fully Furnished,900,2026-08-24,2026-09-18,False,False,False,False
+1119,Tampines,Common Room,Fully Furnished,900,2026-08-13,2026-09-18,False,False,False,False
+1120,Jurong West,Common Room,Fully Furnished,899,2026-09-14,2026-09-18,False,False,False,False
+1121,Bukit Batok,Common Room,Fully Furnished,800,2026-02-27,2026-09-18,False,False,False,False
+1122,Tampines,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1123,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1124,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-14,2026-09-18,False,False,False,False
+1125,Yishun,Common Room,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1126,Choa Chu Kang,Common Room,Fully Furnished,1000,2026-07-23,2026-09-18,False,False,False,False
+1127,Jurong West,Common Room,Fully Furnished,1200,2026-08-20,2026-09-18,False,False,False,True
+1128,Clementi,Common Room,Fully Furnished,1200,2026-08-24,2026-09-18,False,False,False,False
+1129,Pasir Ris,Common Room,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1130,Geylang,Common Room,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1131,Woodlands,Not stated,Partially Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1132,Jurong West,Common Room,Partially Furnished,800,2024-06-09,2026-09-18,True,False,False,False
+1133,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1600,2026-08-04,2026-09-18,False,False,False,False
+1134,Bishan,Not stated,Fully Furnished,1300,2026-09-14,2026-09-18,False,False,False,False
+1135,Bukit Panjang,Not stated,Fully Furnished,980,2026-09-14,2026-09-18,False,False,False,False
+1136,Bedok,Not stated,Fully Furnished,950,2026-09-14,2026-09-18,False,False,False,False
+1137,Bukit Merah,Common Room,Fully Furnished,970,2026-09-14,2026-09-18,True,False,False,False
+1138,Jurong East,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1139,Bukit Merah,Common Room,Fully Furnished,1400,2026-03-06,2026-09-18,False,False,False,False
+1140,Punggol,Common Room,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1141,Tampines,Not stated,Fully Furnished,950,2026-09-14,2026-09-18,False,False,False,False
+1142,Jurong West,Common Room,Partially Furnished,750,2026-03-31,2026-09-18,False,False,False,False
+1143,Sengkang,Common Room,Fully Furnished,800,2026-04-23,2026-09-18,False,False,False,False
+1144,Ang Mo Kio,Common Room,Fully Furnished,850,2026-07-09,2026-09-18,True,True,False,True
+1145,Bukit Merah,Common Room,Partially Furnished,1450,2026-09-14,2026-09-18,False,False,False,False
+1146,Choa Chu Kang,Common Room,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1147,Sengkang,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1148,Bukit Panjang,Common Room,Fully Furnished,850,2026-07-20,2026-09-18,False,False,False,False
+1149,Bedok,Common Room,Partially Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1150,Bukit Merah,Not stated,Partially Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1151,Choa Chu Kang,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1152,Kallang/Whampoa,Common Room,Partially Furnished,1000,2026-03-19,2026-09-18,False,False,False,False
+1153,Hougang,Not stated,,850,2026-09-14,2026-09-18,False,False,False,False
+1154,Sengkang,Not stated,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,True
+1155,Sembawang,Not stated,Fully Furnished,550,2026-09-14,2026-09-18,True,False,False,False
+1156,Choa Chu Kang,Common Room,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1157,Bedok,Master bedroom with ensuite bath,Fully Furnished,2999,2026-09-05,2026-09-18,False,False,False,False
+1158,Yishun,Common Room,Fully Furnished,750,2026-09-14,2026-09-18,False,False,False,False
+1159,Ang Mo Kio,Common Room,Fully Furnished,1100,2026-09-14,2026-09-18,False,False,False,False
+1160,Punggol,Common Room,Fully Furnished,800,2026-05-27,2026-09-18,False,False,False,False
+1161,Bedok,Common Room,Partially Furnished,800,2025-09-29,2026-09-18,False,False,False,False
+1162,Kallang/Whampoa,Common Room,Partially Furnished,1300,2026-09-14,2026-09-18,False,False,False,False
+1163,Sengkang,Common Room,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1164,Hougang,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1165,Bishan,Common Room,Partially Furnished,850,2026-09-14,2026-09-18,True,True,False,True
+1166,Kallang/Whampoa,Common Room,Fully Furnished,1150,2026-09-14,2026-09-18,False,False,False,False
+1167,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1900,2026-09-14,2026-09-18,False,False,False,False
+1168,Bishan,Common Room,Fully Furnished,1350,2026-09-14,2026-09-18,True,False,False,False
+1169,Jurong West,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1170,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1171,Clementi,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-14,2026-09-18,False,False,False,False
+1172,Bukit Panjang,Common Room,Fully Furnished,800,2026-08-31,2026-09-18,False,False,False,False
+1173,Ang Mo Kio,Not stated,Fully Furnished,1300,2026-09-14,2026-09-18,False,False,True,False
+1174,Clementi,Common Room,Fully Furnished,900,2026-08-22,2026-09-18,False,False,False,False
+1175,Yishun,Common Room,Fully Furnished,980,2026-07-28,2026-09-18,False,False,False,False
+1176,Central Area,Common Room,Partially Furnished,1700,2026-09-14,2026-09-18,False,False,False,False
+1177,Jurong West,Common Room,Fully Furnished,950,2026-08-04,2026-09-18,False,False,False,False
+1178,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1860,2026-08-08,2026-09-18,False,False,False,False
+1179,Sembawang,Common Room,Partially Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1180,Bukit Batok,Master bedroom with ensuite bath,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1181,Choa Chu Kang,Common Room,Fully Furnished,800,2026-08-26,2026-09-18,False,False,False,False
+1182,Punggol,Common Room,,850,2026-09-14,2026-09-18,False,False,False,False
+1183,Choa Chu Kang,Common Room,Fully Furnished,850,2026-07-05,2026-09-18,True,False,False,False
+1184,Punggol,Common Room,Fully Furnished,850,2026-07-17,2026-09-18,True,False,False,False
+1185,Sengkang,Common Room,Fully Furnished,850,2026-07-17,2026-09-18,True,False,False,False
+1186,Jurong West,Common Room,Fully Furnished,850,2026-08-04,2026-09-18,True,False,False,False
+1187,Choa Chu Kang,Common Room,Fully Furnished,850,2026-07-28,2026-09-18,False,False,False,False
+1188,Yishun,Common Room,Fully Furnished,850,2026-08-06,2026-09-18,True,False,False,False
+1189,Sengkang,Common Room,Fully Furnished,850,2026-08-12,2026-09-18,False,False,False,False
+1190,Bukit Batok,Common Room,Fully Furnished,850,2026-08-19,2026-09-18,False,False,False,False
+1191,Hougang,Common Room,Fully Furnished,850,2026-08-17,2026-09-18,False,False,False,False
+1192,Kallang/Whampoa,Common Room,Fully Furnished,850,2026-08-23,2026-09-18,True,False,False,False
+1193,Punggol,Common Room,Fully Furnished,850,2026-08-20,2026-09-18,False,False,False,False
+1194,Hougang,Common Room,Fully Furnished,850,2026-08-25,2026-09-18,True,False,False,False
+1195,Sengkang,Common Room,Fully Furnished,850,2026-08-30,2026-09-18,False,False,False,False
+1196,Yishun,Common Room,Fully Furnished,850,2026-08-28,2026-09-18,False,False,False,False
+1197,Yishun,Common Room,Fully Furnished,850,2026-09-09,2026-09-18,False,False,False,False
+1198,Sembawang,Common Room,Fully Furnished,850,2026-09-02,2026-09-18,False,False,False,False
+1199,Sengkang,Common Room,Fully Furnished,900,2026-08-05,2026-09-18,True,False,False,False
+1200,Sengkang,Common Room,Fully Furnished,900,2026-05-21,2026-09-18,False,False,False,False
+1201,Woodlands,Common Room,Fully Furnished,900,2026-08-19,2026-09-18,False,False,False,False
+1202,Yishun,Common Room,Fully Furnished,900,2026-08-24,2026-09-18,False,False,False,False
+1203,Tampines,Common Room,Fully Furnished,900,2026-08-21,2026-09-18,False,False,False,False
+1204,Jurong West,Common Room,Fully Furnished,900,2026-08-27,2026-09-18,False,False,False,False
+1205,Sengkang,Common Room,Fully Furnished,900,2026-08-27,2026-09-18,False,False,False,False
+1206,Bukit Panjang,Common Room,Fully Furnished,900,2026-08-27,2026-09-18,False,False,False,False
+1207,Hougang,Common Room,Fully Furnished,900,2026-08-31,2026-09-18,True,False,False,False
+1208,Bukit Merah,Common Room,Fully Furnished,900,2026-09-02,2026-09-18,True,False,False,False
+1209,Geylang,Common Room,Fully Furnished,900,2026-09-01,2026-09-18,False,False,False,False
+1210,Sembawang,Common Room,Fully Furnished,900,2026-09-10,2026-09-18,False,False,False,False
+1211,Woodlands,Common Room,Fully Furnished,900,2026-09-07,2026-09-18,True,False,False,False
+1212,Woodlands,Common Room,Fully Furnished,950,2026-07-21,2026-09-18,True,False,False,False
+1213,Tampines,Common Room,Fully Furnished,950,2026-07-29,2026-09-18,True,False,False,False
+1214,Ang Mo Kio,Common Room,Fully Furnished,950,2026-07-26,2026-09-18,True,False,False,False
+1215,Punggol,Common Room,Fully Furnished,950,2026-08-17,2026-09-18,False,False,False,False
+1216,Bedok,Common Room,Fully Furnished,950,2026-08-03,2026-09-18,True,False,False,False
+1217,Woodlands,Common Room,Fully Furnished,950,2026-08-24,2026-09-18,False,False,False,False
+1218,Clementi,Common Room,Fully Furnished,1100,2026-09-14,2026-09-18,False,False,False,False
+1219,Serangoon,Common Room,Fully Furnished,950,2026-09-03,2026-09-18,True,False,False,False
+1220,Serangoon,Common Room,Fully Furnished,950,2026-09-04,2026-09-18,False,False,False,False
+1221,Bukit Merah,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1222,Tampines,Common Room,Fully Furnished,1000,2026-07-29,2026-09-18,True,False,False,False
+1223,Bukit Batok,Common Room,Fully Furnished,1000,2026-07-17,2026-09-18,True,False,False,False
+1224,Woodlands,Common Room,Fully Furnished,1000,2026-07-29,2026-09-18,True,False,False,False
+1225,Sengkang,Common Room,Fully Furnished,1000,2026-08-01,2026-09-18,True,False,False,False
+1226,Pasir Ris,Common Room,Fully Furnished,1000,2026-08-19,2026-09-18,False,False,False,False
+1227,Tampines,Common Room,Fully Furnished,1000,2026-08-24,2026-09-18,False,False,False,False
+1228,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-08-28,2026-09-18,False,False,False,False
+1229,Jurong East,Common Room,Fully Furnished,1000,2026-08-26,2026-09-18,True,False,False,False
+1230,Clementi,Common Room,Fully Furnished,1000,2026-09-02,2026-09-18,True,False,False,False
+1231,Bedok,Common Room,Fully Furnished,1000,2026-08-28,2026-09-18,False,False,False,False
+1232,Bishan,Common Room,Fully Furnished,1000,2026-09-04,2026-09-18,True,False,False,False
+1233,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-09-08,2026-09-18,True,False,False,False
+1234,Jurong East,Common Room,Fully Furnished,1000,2026-09-07,2026-09-18,True,False,False,False
+1235,Jurong East,Common Room,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1236,Choa Chu Kang,Common Room,Fully Furnished,1000,2026-09-08,2026-09-18,True,False,False,False
+1237,Sembawang,Master bedroom with ensuite bath,Fully Furnished,1100,2026-07-10,2026-09-18,True,False,False,False
+1238,Jurong East,Common Room,Fully Furnished,1100,2026-09-07,2026-09-18,False,False,False,False
+1239,Serangoon,Master bedroom with ensuite bath,Fully Furnished,1100,2026-09-09,2026-09-18,True,False,False,False
+1240,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-08-15,2026-09-18,False,False,False,False
+1241,Punggol,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-05,2026-09-18,True,False,False,False
+1242,Woodlands,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-13,2026-09-18,True,False,False,False
+1243,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1250,2026-09-05,2026-09-18,False,False,False,False
+1244,Bukit Panjang,Master bedroom with ensuite bath,Fully Furnished,1250,2026-09-11,2026-09-18,True,False,False,False
+1245,Punggol,Master bedroom with ensuite bath,Fully Furnished,1300,2026-08-23,2026-09-18,False,False,False,False
+1246,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-10,2026-09-18,False,False,False,False
+1247,Yishun,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-03,2026-09-18,False,False,False,False
+1248,Hougang,Master bedroom with ensuite bath,Fully Furnished,1350,2026-09-13,2026-09-18,False,False,False,False
+1249,Yishun,Common Room,Fully Furnished,3299,2026-08-15,2026-09-18,False,False,False,False
+1250,Serangoon,Common Room,Fully Furnished,2950,2026-08-14,2026-09-18,False,False,False,False
+1251,Ang Mo Kio,Master bedroom with ensuite bath,,1250,2026-09-14,2026-09-18,False,False,False,False
+1252,Punggol,Common Room,Fully Furnished,799,2026-07-20,2026-09-18,False,False,False,False
+1253,Jurong East,Common Room,Fully Furnished,700,2026-09-14,2026-09-18,True,False,False,True
+1254,Choa Chu Kang,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1255,Bukit Merah,Not stated,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1256,Ang Mo Kio,Master bedroom with ensuite bath,Partially Furnished,1600,2026-09-14,2026-09-18,True,True,False,False
+1257,Hougang,Common Room,Fully Furnished,1000,2025-12-15,2026-09-18,False,False,False,False
+1258,Clementi,Not stated,Fully Furnished,1200,2026-09-14,2026-09-18,True,False,False,True
+1259,Bukit Batok,Common Room,Partially Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1260,Toa Payoh,Common Room,Fully Furnished,1000,2026-06-14,2026-09-18,False,False,False,False
+1261,Bukit Batok,Shared Room,Partially Furnished,400,2026-09-14,2026-09-18,False,False,False,False
+1262,Ang Mo Kio,Common Room,Fully Furnished,1199,2026-07-29,2026-09-18,False,False,False,False
+1263,Geylang,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1264,Tampines,Common Room,Fully Furnished,800,2026-04-01,2026-09-18,False,False,False,False
+1265,Ang Mo Kio,Common Room,Fully Furnished,850,2026-07-16,2026-09-18,False,False,False,False
+1266,Bukit Merah,Not stated,Fully Furnished,1350,2026-09-14,2026-09-18,False,False,False,True
+1267,Hougang,Common Room,Partially Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1268,Sengkang,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1269,Choa Chu Kang,Not stated,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1270,Jurong West,Common Room,Fully Furnished,950,2026-08-11,2026-09-18,False,False,False,False
+1271,Woodlands,Common Room,Unfurnished,800,2026-09-14,2026-09-18,False,False,False,False
+1272,Jurong West,Common Room,Partially Furnished,900,2026-04-10,2026-09-18,False,False,False,False
+1273,Ang Mo Kio,Common Room,Fully Furnished,1100,2026-07-27,2026-09-18,False,False,False,False
+1274,Sengkang,Not stated,Fully Furnished,950,2026-09-14,2026-09-18,False,False,False,False
+1275,Kallang/Whampoa,Common Room,Partially Furnished,1500,2026-09-14,2026-09-18,False,False,False,False
+1276,Bukit Merah,Common Room,Fully Furnished,1300,2026-09-14,2026-09-18,False,False,False,False
+1277,Punggol,Common Room,Fully Furnished,895,2026-04-25,2026-09-18,False,False,False,False
+1278,Bishan,Common Room,Fully Furnished,1100,2026-05-06,2026-09-18,False,False,False,False
+1279,Woodlands,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1280,Serangoon,Master bedroom with ensuite bath,Fully Furnished,1088,2025-12-26,2026-09-18,False,False,False,False
+1281,Bedok,Not stated,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1282,Bukit Batok,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1283,Sengkang,Common Room,Fully Furnished,850,2026-09-01,2026-09-18,False,False,False,False
+1284,Tampines,Common Room,Fully Furnished,950,2026-03-08,2026-09-18,False,False,False,False
+1285,Tampines,Master bedroom with ensuite bath,Fully Furnished,1880,2026-09-14,2026-09-18,False,False,False,False
+1286,Bukit Batok,Common Room,Partially Furnished,500,2026-09-14,2026-09-18,False,False,False,False
+1287,Choa Chu Kang,Common Room,Fully Furnished,2100,2026-09-14,2026-09-18,False,False,False,False
+1288,Bukit Panjang,Not stated,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1289,Jurong East,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1290,Bukit Panjang,Common Room,Partially Furnished,1000,2026-07-06,2026-09-18,False,False,False,False
+1291,Bedok,Common Room,Fully Furnished,850,2026-09-05,2026-09-18,False,False,False,False
+1292,Ang Mo Kio,Common Room,Fully Furnished,850,2026-02-08,2026-09-18,False,False,False,False
+1293,Sengkang,Common Room,Fully Furnished,900,2026-08-01,2026-09-18,False,False,False,False
+1294,Hougang,Common Room,Partially Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1295,Bukit Batok,Common Room,Partially Furnished,1000,2026-09-14,2026-09-18,True,False,False,True
+1296,Ang Mo Kio,Not stated,Fully Furnished,800,2026-09-14,2026-09-18,True,True,False,False
+1297,Woodlands,Common Room,Partially Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1298,Bedok,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1299,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,True
+1300,Bukit Merah,Common Room,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1301,Tampines,Not stated,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1302,Pasir Ris,Common Room,Partially Furnished,850,2026-05-30,2026-09-18,False,False,False,False
+1303,Bishan,Common Room,Partially Furnished,888,2026-07-28,2026-09-18,False,False,False,False
+1304,Bukit Panjang,Master bedroom with ensuite bath,Fully Furnished,1100,2026-08-04,2026-09-18,False,False,False,False
+1305,Toa Payoh,Master bedroom with ensuite bath,Fully Furnished,1900,2026-09-14,2026-09-18,False,False,False,False
+1306,Geylang,Common Room,Fully Furnished,1099,2026-09-09,2026-09-18,False,False,False,False
+1307,Yishun,Common Room,Fully Furnished,800,2026-06-08,2026-09-18,False,False,False,False
+1308,Punggol,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1309,Punggol,Common Room,Partially Furnished,800,2026-07-11,2026-09-18,False,False,False,False
+1310,Bedok,Not stated,Partially Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1311,Queenstown,Master bedroom with ensuite bath,Unfurnished,1800,2026-09-14,2026-09-18,False,False,False,False
+1312,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1313,Marine Parade,Common Room,Fully Furnished,1250,2026-09-14,2026-09-18,False,False,False,False
+1314,Sembawang,Common Room,Fully Furnished,800,2026-03-10,2026-09-18,False,False,False,False
+1315,Choa Chu Kang,Common Room,Fully Furnished,999,2026-07-26,2026-09-18,False,False,True,False
+1316,Ang Mo Kio,Common Room,Fully Furnished,550,2026-03-19,2026-09-18,False,False,False,False
+1317,Hougang,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1318,Woodlands,Common Room,Fully Furnished,450,2026-09-14,2026-09-18,False,False,False,False
+1319,Tampines,Common Room,Fully Furnished,800,2026-09-14,2026-09-18,True,False,False,False
+1320,Tampines,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1321,Sembawang,Common Room,Fully Furnished,1000,2026-08-14,2026-09-18,False,False,False,False
+1322,Pasir Ris,Common Room,Fully Furnished,980,2026-09-14,2026-09-18,False,False,False,False
+1323,Kallang/Whampoa,Common Room,Fully Furnished,1100,2026-09-03,2026-09-18,True,False,False,True
+1324,Choa Chu Kang,Not stated,,850,2026-09-14,2026-09-18,True,False,False,False
+1325,Punggol,Common Room,Fully Furnished,900,2026-08-22,2026-09-18,False,False,False,False
+1326,Jurong East,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1327,Sengkang,Common Room,Fully Furnished,850,2026-07-07,2026-09-18,False,False,False,False
+1328,Bukit Panjang,Common Room,Partially Furnished,750,2026-09-14,2026-09-18,False,False,False,False
+1329,Woodlands,Common Room,Fully Furnished,900,2026-05-03,2026-09-18,False,False,False,False
+1330,Choa Chu Kang,Common Room,Fully Furnished,750,2026-09-14,2026-09-18,True,False,False,False
+1331,Jurong West,Common Room,Fully Furnished,1500,2026-07-07,2026-09-18,False,False,False,False
+1332,Sembawang,Common Room,Fully Furnished,900,2026-07-10,2026-09-18,False,False,False,False
+1333,Woodlands,Not stated,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1334,Bukit Merah,Common Room,Fully Furnished,1150,2026-09-14,2026-09-18,False,False,False,False
+1335,Hougang,Master bedroom with ensuite bath,Partially Furnished,1400,2026-09-14,2026-09-18,False,False,False,False
+1336,Choa Chu Kang,Common Room,Partially Furnished,1000,2026-08-04,2026-09-18,False,False,False,False
+1337,Jurong West,Common Room,Fully Furnished,1100,2026-08-01,2026-09-18,True,False,False,False
+1338,Bukit Panjang,Common Room,Fully Furnished,750,2026-08-04,2026-09-18,False,False,False,False
+1339,Clementi,Master bedroom with ensuite bath,Fully Furnished,1450,2026-09-14,2026-09-18,False,False,False,False
+1340,Jurong East,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1341,Yishun,Common Room,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,True
+1342,Tengah,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-14,2026-09-18,True,False,False,False
+1343,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-08-14,2026-09-18,False,False,False,False
+1344,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-08-14,2026-09-18,False,False,False,False
+1345,Tampines,Not stated,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1346,Geylang,Common Room,Fully Furnished,1300,2026-09-14,2026-09-18,False,False,False,False
+1347,Punggol,Not stated,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1348,Woodlands,Common Room,Partially Furnished,950,2026-04-20,2026-09-18,False,False,False,False
+1349,Jurong West,Common Room,Fully Furnished,550,2026-01-29,2026-09-18,False,False,False,False
+1350,Yishun,Not stated,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1351,Jurong West,Common Room,Fully Furnished,950,2026-08-15,2026-09-18,False,False,False,False
+1352,Bukit Panjang,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-14,2026-09-18,False,False,False,False
+1353,Tampines,Not stated,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1354,Bedok,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-14,2026-09-18,False,False,False,False
+1355,Punggol,Common Room,Fully Furnished,880,2026-09-14,2026-09-18,False,False,False,False
+1356,Bukit Merah,Not stated,Fully Furnished,1400,2026-09-14,2026-09-18,False,False,False,False
+1357,Bukit Merah,Common Room,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1358,Jurong West,Common Room,Fully Furnished,1200,2026-05-22,2026-09-18,False,False,False,False
+1359,Geylang,Shared Room,Partially Furnished,400,2026-09-14,2026-09-18,False,False,False,False
+1360,Hougang,Common Room,Partially Furnished,950,2026-02-03,2026-09-18,False,False,False,False
+1361,Yishun,Common Room,Fully Furnished,1100,2026-09-14,2026-09-18,False,False,False,False
+1362,Sembawang,Common Room,Unfurnished,900,2026-08-14,2026-09-18,False,False,False,False
+1363,Bukit Batok,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1364,Bukit Batok,Common Room,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1365,Bedok,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,True,False
+1366,Woodlands,Common Room,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1367,Clementi,Common Room,Partially Furnished,1350,2026-08-02,2026-09-18,True,False,False,True
+1368,Hougang,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1369,Bukit Batok,Common Room,Partially Furnished,900,2026-08-14,2026-09-18,False,False,False,False
+1370,Geylang,Common Room,Fully Furnished,900,2026-09-02,2026-09-18,False,False,False,False
+1371,Yishun,Common Room,Fully Furnished,800,2026-03-01,2026-09-18,False,False,False,False
+1372,Choa Chu Kang,Master bedroom with ensuite bath,Fully Furnished,800,2026-09-14,2026-09-18,False,False,False,False
+1373,Serangoon,Not stated,Fully Furnished,850,2026-09-14,2026-09-18,False,False,False,False
+1374,Queenstown,Common Room,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1375,Jurong West,Not stated,Partially Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1376,Tampines,Common Room,Fully Furnished,1000,2026-08-18,2026-09-18,False,False,False,False
+1377,Pasir Ris,Common Room,Partially Furnished,1000,2026-03-13,2026-09-18,False,False,False,False
+1378,Bedok,Common Room,Fully Furnished,1200,2026-06-14,2026-09-18,False,False,False,False
+1379,Tampines,Common Room,Partially Furnished,750,2026-04-30,2026-09-18,False,False,False,False
+1380,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1250,2026-08-31,2026-09-18,False,False,False,False
+1381,Bishan,Common Room,Partially Furnished,1100,2026-03-30,2026-09-18,False,False,False,False
+1382,Tampines,Not stated,,1400,2026-09-14,2026-09-18,False,False,False,False
+1383,Punggol,Master bedroom with ensuite bath,Partially Furnished,1600,2026-05-18,2026-09-18,False,False,False,False
+1384,Tampines,Common Room,Fully Furnished,1200,2026-07-27,2026-09-18,False,False,False,False
+1385,Bukit Batok,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1386,Central Area,Common Room,Fully Furnished,1500,2026-09-09,2026-09-18,False,False,False,False
+1387,Toa Payoh,Not stated,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1388,Bukit Panjang,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1389,Tampines,Common Room,Partially Furnished,1000,2026-08-24,2026-09-18,False,False,False,False
+1390,Central Area,Master bedroom with ensuite bath,Fully Furnished,1800,2026-07-16,2026-09-18,False,False,False,False
+1391,Geylang,Common Room,Fully Furnished,900,2026-09-14,2026-09-18,False,False,False,False
+1392,Yishun,Common Room,Fully Furnished,1100,2026-06-29,2026-09-18,False,False,False,False
+1393,Choa Chu Kang,Common Room,Fully Furnished,1100,2026-06-14,2026-09-18,False,False,False,False
+1394,Tampines,Not stated,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1395,Hougang,Not stated,Fully Furnished,1088,2026-09-14,2026-09-18,False,False,False,False
+1396,Bukit Batok,Master bedroom with ensuite bath,Partially Furnished,1400,2026-07-23,2026-09-18,False,False,False,False
+1397,Marine Parade,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,True
+1398,Bedok,Common Room,Fully Furnished,500,2026-09-14,2026-09-18,False,False,False,True
+1399,Bukit Merah,Common Room,Fully Furnished,1100,2026-04-13,2026-09-18,False,False,False,False
+1400,Jurong West,Common Room,Fully Furnished,1000,2026-09-14,2026-09-18,False,False,False,False
+1401,Clementi,Common Room,Partially Furnished,1200,2026-09-05,2026-09-18,False,False,False,False
+1402,Geylang,Common Room,Partially Furnished,950,2026-08-28,2026-09-18,False,False,False,False
+1403,Tampines,Not stated,Fully Furnished,1200,2026-09-14,2026-09-18,False,False,False,False
+1404,Bukit Batok,Common Room,Fully Furnished,850,2026-04-27,2026-09-18,False,False,False,False
+1405,Yishun,Master bedroom with ensuite bath,Fully Furnished,1100,2026-08-24,2026-09-18,True,False,False,False
+1406,Yishun,Common Room,Fully Furnished,800,2026-08-20,2026-09-18,False,False,False,False
+1407,Jurong West,Common Room,Fully Furnished,750,2026-09-13,2026-09-18,False,False,False,False
+1408,Bukit Batok,Common Room,Fully Furnished,900,2026-07-12,2026-09-18,False,False,False,False
+1409,Tampines,Common Room,Fully Furnished,1000,2026-06-24,2026-09-18,False,False,False,False
+1410,Bukit Panjang,Common Room,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1411,Queenstown,Common Room,Fully Furnished,999,2026-09-13,2026-09-18,False,False,False,True
+1412,Ang Mo Kio,Not stated,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1413,Toa Payoh,Common Room,Fully Furnished,1500,2026-09-13,2026-09-18,False,False,False,False
+1414,Tampines,Common Room,Fully Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1415,Bukit Merah,Common Room,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1416,Sengkang,Common Room,Partially Furnished,950,2026-08-20,2026-09-18,False,False,False,False
+1417,Jurong East,Not stated,,1000,2026-09-13,2026-09-18,True,False,False,False
+1418,Bedok,Common Room,Fully Furnished,800,2026-09-13,2026-09-18,False,False,False,False
+1419,Tampines,Common Room,Fully Furnished,1000,2026-09-06,2026-09-18,False,False,False,False
+1420,Yishun,Common Room,Fully Furnished,750,2026-09-13,2026-09-18,False,False,False,False
+1421,Hougang,Common Room,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1422,Sembawang,Common Room,Fully Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1423,Toa Payoh,Not stated,Fully Furnished,1200,2026-09-13,2026-09-18,False,False,False,False
+1424,Bedok,Common Room,Partially Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1425,Pasir Ris,Not stated,,500,2026-09-13,2026-09-18,False,False,False,False
+1426,Central Area,Common Room,Fully Furnished,1380,2026-09-13,2026-09-18,False,False,False,False
+1427,Pasir Ris,Common Room,Fully Furnished,900,2026-01-25,2026-09-18,False,False,False,False
+1428,Kallang/Whampoa,Not stated,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1429,Bishan,Common Room,Fully Furnished,950,2026-09-13,2026-09-18,False,False,False,False
+1430,Woodlands,Common Room,Fully Furnished,700,2026-09-13,2026-09-18,False,False,False,False
+1431,Sengkang,Common Room,Partially Furnished,950,2026-09-13,2026-09-18,False,False,False,False
+1432,Bukit Panjang,Common Room,Fully Furnished,750,2026-08-12,2026-09-18,False,False,True,False
+1433,Hougang,Common Room,Fully Furnished,1100,2026-05-18,2026-09-18,False,False,True,False
+1434,Hougang,Common Room,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1435,Woodlands,Master bedroom with ensuite bath,Fully Furnished,2000,2026-09-13,2026-09-18,False,False,False,False
+1436,Hougang,Common Room,Fully Furnished,900,2026-07-06,2026-09-18,False,False,False,False
+1437,Clementi,Master bedroom with ensuite bath,Fully Furnished,1600,2026-02-26,2026-09-18,False,False,False,False
+1438,Tampines,Common Room,Fully Furnished,950,2026-08-22,2026-09-18,False,False,False,False
+1439,Jurong West,Not stated,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1440,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-09-13,2026-09-18,True,False,False,True
+1441,Punggol,Common Room,Fully Furnished,980,2026-09-13,2026-09-18,False,False,False,False
+1442,Choa Chu Kang,Master bedroom with ensuite bath,Partially Furnished,2800,2026-09-13,2026-09-18,False,False,False,False
+1443,Pasir Ris,Common Room,Fully Furnished,1000,2026-08-11,2026-09-18,False,False,False,False
+1444,Hougang,Master bedroom with ensuite bath,Partially Furnished,1500,2026-09-13,2026-09-18,False,False,False,False
+1445,Pasir Ris,Common Room,Partially Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1446,Hougang,Common Room,Fully Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1447,Jurong East,Common Room,Partially Furnished,850,2026-06-24,2026-09-18,True,False,False,False
+1448,Toa Payoh,Common Room,Fully Furnished,900,2026-07-27,2026-09-18,False,False,False,False
+1449,Woodlands,Not stated,Fully Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1450,Sengkang,Common Room,Fully Furnished,700,2026-09-13,2026-09-18,True,False,False,False
+1451,Bukit Merah,Common Room,Fully Furnished,1300,2026-09-08,2026-09-18,False,False,False,False
+1452,Bukit Merah,Common Room,Fully Furnished,590,2026-09-13,2026-09-18,True,False,False,True
+1453,Bukit Panjang,Not stated,Fully Furnished,990,2026-09-13,2026-09-18,False,False,False,False
+1454,Hougang,Not stated,Partially Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1455,Punggol,Common Room,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1456,Bedok,Common Room,Fully Furnished,1200,2026-09-13,2026-09-18,False,False,False,False
+1457,Jurong West,Common Room,Fully Furnished,1150,2026-09-13,2026-09-18,False,False,False,False
+1458,Tampines,Common Room,Partially Furnished,950,2026-03-09,2026-09-18,False,False,False,False
+1459,Woodlands,Common Room,Partially Furnished,600,2026-08-24,2026-09-18,True,False,True,True
+1460,Ang Mo Kio,Common Room,Fully Furnished,950,2026-09-13,2026-09-18,False,False,False,False
+1461,Woodlands,Common Room,Fully Furnished,800,2026-09-13,2026-09-18,False,False,False,False
+1462,Bukit Batok,Common Room,Fully Furnished,1000,2026-07-29,2026-09-18,False,False,False,False
+1463,Bedok,Not stated,Fully Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1464,Yishun,Common Room,Fully Furnished,800,2026-02-07,2026-09-18,False,False,False,False
+1465,Tampines,Common Room,Fully Furnished,1200,2026-09-13,2026-09-18,False,False,False,False
+1466,Bukit Batok,Common Room,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,True
+1467,Choa Chu Kang,Common Room,Fully Furnished,1200,2026-05-28,2026-09-18,True,False,False,False
+1468,Jurong East,Common Room,Fully Furnished,1000,2026-07-21,2026-09-18,False,False,False,False
+1469,Bukit Batok,Common Room,Partially Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1470,Bukit Batok,Common Room,Fully Furnished,700,2026-04-13,2026-09-18,False,False,False,False
+1471,Sengkang,Common Room,Fully Furnished,760,2026-07-29,2026-09-18,False,False,False,False
+1472,Choa Chu Kang,Common Room,Fully Furnished,1000,2026-09-13,2026-09-18,True,False,False,False
+1473,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1474,Yishun,Common Room,Fully Furnished,750,2026-09-13,2026-09-18,False,False,False,False
+1475,Kallang/Whampoa,Common Room,Fully Furnished,700,2026-08-22,2026-09-18,False,False,False,False
+1476,Jurong West,Common Room,Fully Furnished,900,2026-08-06,2026-09-18,False,False,False,False
+1477,Choa Chu Kang,Common Room,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1478,Hougang,Common Room,Fully Furnished,1200,2026-09-13,2026-09-18,False,False,False,False
+1479,Bishan,Master bedroom with ensuite bath,Fully Furnished,1600,2026-08-10,2026-09-18,False,False,False,False
+1480,Jurong West,Common Room,Fully Furnished,800,2026-09-13,2026-09-18,False,False,False,False
+1481,Hougang,Common Room,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1482,Toa Payoh,Common Room,Fully Furnished,950,2026-08-01,2026-09-18,False,False,False,False
+1483,Punggol,Common Room,Fully Furnished,900,2026-08-21,2026-09-18,False,False,False,False
+1484,Punggol,Common Room,Partially Furnished,800,2026-09-13,2026-09-18,False,False,False,False
+1485,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-06-28,2026-09-18,False,False,False,False
+1486,Jurong East,Common Room,Fully Furnished,900,2026-09-13,2026-09-18,False,True,False,False
+1487,Bukit Merah,Not stated,Fully Furnished,1500,2026-09-13,2026-09-18,False,False,False,False
+1488,Punggol,Common Room,Partially Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1489,Jurong East,Common Room,Fully Furnished,800,2026-09-13,2026-09-18,True,False,False,False
+1490,Punggol,Common Room,Partially Furnished,780,2026-07-04,2026-09-18,False,False,False,False
+1491,Sembawang,Master bedroom with ensuite bath,Fully Furnished,1350,2026-07-06,2026-09-18,False,False,False,False
+1492,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-13,2026-09-18,True,False,False,False
+1493,Yishun,Common Room,Partially Furnished,780,2026-09-12,2026-09-18,False,False,False,False
+1494,Hougang,Common Room,Fully Furnished,850,2026-05-21,2026-09-18,False,False,False,False
+1495,Woodlands,Master bedroom with ensuite bath,Fully Furnished,1000,2026-08-03,2026-09-18,False,False,False,False
+1496,Queenstown,Not stated,Fully Furnished,1200,2026-09-13,2026-09-18,False,False,False,False
+1497,Bedok,Not stated,Partially Furnished,650,2026-09-13,2026-09-18,False,False,False,True
+1498,Hougang,Not stated,Partially Furnished,550,2026-09-13,2026-09-18,True,False,False,True
+1499,Hougang,Common Room,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1500,Toa Payoh,Common Room,Fully Furnished,1100,2026-09-13,2026-09-18,False,False,False,False
+1501,Woodlands,Common Room,Partially Furnished,900,2026-09-13,2026-09-18,False,False,False,False
+1502,Clementi,Common Room,Fully Furnished,1200,2026-09-13,2026-09-18,False,False,False,False
+1503,Sengkang,Common Room,Fully Furnished,750,2026-06-20,2026-09-18,False,False,False,False
+1504,Clementi,Common Room,Fully Furnished,899,2026-09-13,2026-09-18,False,False,False,False
+1505,Punggol,Common Room,Fully Furnished,780,2026-07-23,2026-09-18,False,False,False,False
+1506,Bukit Batok,Master bedroom with ensuite bath,Fully Furnished,1049,2026-09-13,2026-09-18,False,False,False,True
+1507,Yishun,Not stated,Fully Furnished,1000,2026-09-13,2026-09-18,False,False,False,False
+1508,Punggol,Common Room,Fully Furnished,1000,2025-11-11,2026-09-18,False,False,False,False
+1509,Jurong West,Common Room,Fully Furnished,950,2026-09-13,2026-09-18,False,False,False,False
+1510,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-06-29,2026-09-18,False,False,False,False
+1511,Sengkang,Common Room,Fully Furnished,1200,2026-08-06,2026-09-18,False,False,False,False
+1512,Yishun,Not stated,Fully Furnished,820,2026-09-13,2026-09-18,False,False,False,False
+1513,Hougang,Common Room,Fully Furnished,550,2026-06-20,2026-09-18,False,False,False,False
+1514,Hougang,Common Room,Fully Furnished,900,2026-08-06,2026-09-18,False,False,False,False
+1515,Bedok,Common Room,Fully Furnished,1050,2026-07-15,2026-09-18,False,False,False,False
+1516,Bukit Batok,Not stated,Fully Furnished,1200,2026-09-13,2026-09-18,False,False,False,False
+1517,Yishun,Common Room,Fully Furnished,700,2026-09-13,2026-09-18,True,False,False,False
+1518,Punggol,Common Room,Fully Furnished,850,2026-06-17,2026-09-18,False,False,False,False
+1519,Kallang/Whampoa,Common Room,Fully Furnished,1200,2026-08-09,2026-09-18,False,False,False,False
+1520,Yishun,Common Room,Partially Furnished,900,2026-07-20,2026-09-18,False,False,False,False
+1521,Woodlands,Common Room,Unfurnished,950,2026-08-24,2026-09-18,False,False,False,False
+1522,Jurong West,Common Room,Partially Furnished,850,2026-07-29,2026-09-18,False,False,False,False
+1523,Central Area,Common Room,Fully Furnished,2800,2026-08-03,2026-09-18,False,False,False,False
+1524,Pasir Ris,Common Room,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1525,Yishun,Not stated,Fully Furnished,850,2026-09-13,2026-09-18,False,False,False,False
+1526,Woodlands,Not stated,Fully Furnished,1350,2026-09-13,2026-09-18,False,False,False,False
+1527,Hougang,Common Room,Fully Furnished,950,2026-09-13,2026-09-18,False,False,False,False
+1528,Bedok,Common Room,Fully Furnished,750,2026-09-13,2026-09-18,False,False,False,False
+1529,Sengkang,Common Room,Fully Furnished,1000,2026-04-19,2026-09-18,False,False,False,False
+1530,Hougang,Common Room,Fully Furnished,900,2026-07-25,2026-09-19,False,False,False,False
+1531,Punggol,Common Room,Fully Furnished,1200,2026-09-13,2026-09-19,False,False,False,False
+1532,Serangoon,Master bedroom with ensuite bath,Fully Furnished,1600,2026-09-13,2026-09-19,False,False,False,False
+1533,Woodlands,Common Room,Partially Furnished,950,2026-03-31,2026-09-19,False,False,False,False
+1534,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1250,2026-09-13,2026-09-19,False,False,False,False
+1535,Sembawang,Common Room,Fully Furnished,900,2026-09-13,2026-09-19,False,False,False,False
+1536,Bukit Merah,Not stated,Fully Furnished,1250,2026-09-13,2026-09-19,False,False,False,False
+1537,Yishun,Common Room,Fully Furnished,1000,2026-08-20,2026-09-19,False,False,False,False
+1538,Central Area,Master bedroom with ensuite bath,Fully Furnished,1600,2026-06-04,2026-09-19,False,False,False,True
+1539,Choa Chu Kang,Not stated,Fully Furnished,1020,2026-09-13,2026-09-19,False,False,False,False
+1540,Bishan,Common Room,Partially Furnished,1200,2026-09-06,2026-09-19,False,False,False,False
+1541,Yishun,Master bedroom with ensuite bath,Fully Furnished,575,2026-07-05,2026-09-19,False,False,False,False
+1542,Toa Payoh,Common Room,Fully Furnished,1300,2026-09-13,2026-09-19,False,False,False,False
+1543,Choa Chu Kang,Common Room,Partially Furnished,1050,2026-09-13,2026-09-19,False,False,False,False
+1544,Jurong East,Common Room,Fully Furnished,1050,2026-05-28,2026-09-19,False,False,False,False
+1545,Geylang,Common Room,Fully Furnished,1000,2026-09-13,2026-09-19,True,False,False,False
+1546,Woodlands,Common Room,Fully Furnished,950,2026-08-18,2026-09-19,False,False,False,False
+1547,Woodlands,Shared Room,Fully Furnished,550,2026-09-13,2026-09-19,False,False,False,False
+1548,Woodlands,Shared Room,Fully Furnished,700,2026-09-13,2026-09-19,False,False,False,False
+1549,Tampines,Common Room,Partially Furnished,790,2026-08-28,2026-09-19,False,False,False,False
+1550,Queenstown,Common Room,Fully Furnished,1250,2026-09-13,2026-09-19,False,False,False,False
+1551,Punggol,Common Room,Fully Furnished,800,2026-03-31,2026-09-19,False,False,False,False
+1552,Punggol,Shared Room,Fully Furnished,500,2026-09-13,2026-09-19,False,False,False,False
+1553,Toa Payoh,Common Room,Partially Furnished,1000,2026-03-23,2026-09-19,False,False,False,True
+1554,Toa Payoh,Common Room,Fully Furnished,1250,2026-06-07,2026-09-19,False,True,False,False
+1555,Bukit Panjang,Common Room,Partially Furnished,1100,2026-07-25,2026-09-19,False,False,False,False
+1556,Bukit Panjang,Common Room,Partially Furnished,900,2026-07-25,2026-09-19,False,False,False,False
+1557,Toa Payoh,Common Room,Fully Furnished,1150,2026-08-10,2026-09-19,True,True,False,False
+1558,Bukit Merah,Common Room,Unfurnished,1000,2026-09-12,2026-09-19,False,False,False,False
+1559,Yishun,Not stated,Fully Furnished,1400,2026-09-12,2026-09-19,False,False,False,False
+1560,Jurong West,Common Room,Partially Furnished,850,2026-09-12,2026-09-19,False,False,False,False
+1561,Jurong West,Common Room,Fully Furnished,1100,2026-08-11,2026-09-19,False,False,False,False
+1562,Tengah,Common Room,Fully Furnished,950,2026-09-12,2026-09-19,False,False,False,False
+1563,Punggol,Common Room,Fully Furnished,1000,2026-08-03,2026-09-19,False,False,False,False
+1564,Jurong West,Common Room,Fully Furnished,1400,2026-05-28,2026-09-19,False,False,False,False
+1565,Geylang,Common Room,Fully Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1566,Bedok,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1567,Sengkang,Common Room,Fully Furnished,900,2026-05-06,2026-09-19,False,False,False,False
+1568,Sengkang,Common Room,Fully Furnished,700,2026-06-23,2026-09-19,False,False,False,False
+1569,Punggol,Common Room,Partially Furnished,850,2026-09-12,2026-09-19,False,False,False,False
+1570,Jurong East,Common Room,Fully Furnished,800,2026-08-03,2026-09-19,False,False,False,False
+1571,Bukit Merah,Not stated,Fully Furnished,1380,2026-09-12,2026-09-19,False,False,False,False
+1572,Bukit Batok,Not stated,Fully Furnished,850,2026-09-12,2026-09-19,True,False,False,False
+1573,Hougang,Not stated,Fully Furnished,520,2026-09-12,2026-09-19,False,False,False,False
+1574,Jurong East,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-12,2026-09-19,False,False,False,False
+1575,Jurong West,Common Room,Fully Furnished,830,2026-05-05,2026-09-19,False,False,False,False
+1576,Yishun,Common Room,Fully Furnished,1000,2026-09-12,2026-09-19,False,False,False,False
+1577,Tampines,Common Room,Fully Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1578,Punggol,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1579,Central Area,Common Room,Fully Furnished,600,2025-11-25,2026-09-19,False,False,False,False
+1580,Woodlands,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1581,Bukit Batok,Master bedroom with ensuite bath,Fully Furnished,1200,2026-06-17,2026-09-19,False,False,False,False
+1582,Yishun,Common Room,Fully Furnished,1200,2026-09-01,2026-09-19,False,False,False,False
+1583,Bedok,Shared Room,Fully Furnished,500,2026-09-12,2026-09-19,False,False,False,False
+1584,Woodlands,Common Room,Fully Furnished,800,2026-09-12,2026-09-19,False,False,False,False
+1585,Central Area,Common Room,Fully Furnished,1500,2026-06-02,2026-09-19,False,False,True,False
+1586,Sengkang,Common Room,Partially Furnished,750,2026-09-12,2026-09-19,False,False,False,False
+1587,Central Area,Common Room,Fully Furnished,2000,2026-09-12,2026-09-19,False,False,False,False
+1588,Ang Mo Kio,Common Room,Fully Furnished,1250,2026-09-12,2026-09-19,False,False,False,False
+1589,Tengah,Common Room,Fully Furnished,850,2026-03-01,2026-09-19,False,False,False,False
+1590,Bedok,Common Room,Fully Furnished,800,2026-09-12,2026-09-19,False,False,False,False
+1591,Jurong West,Not stated,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1592,Kallang/Whampoa,Master bedroom with ensuite bath,Fully Furnished,1600,2026-09-12,2026-09-19,False,False,False,False
+1593,Toa Payoh,Common Room,Fully Furnished,1250,2026-06-10,2026-09-19,False,False,False,False
+1594,Yishun,Master bedroom with ensuite bath,Fully Furnished,1450,2026-09-12,2026-09-19,False,False,False,False
+1595,Yishun,Not stated,Partially Furnished,800,2026-09-12,2026-09-19,True,False,False,True
+1596,Ang Mo Kio,Common Room,Fully Furnished,780,2026-09-12,2026-09-19,False,False,False,False
+1597,Woodlands,Common Room,Fully Furnished,1000,2026-07-18,2026-09-19,False,False,False,False
+1598,Jurong West,Common Room,Partially Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1599,Pasir Ris,Common Room,Partially Furnished,950,2026-07-22,2026-09-19,False,False,False,False
+1600,Geylang,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-02,2026-09-19,False,False,False,False
+1601,Bukit Panjang,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1602,Choa Chu Kang,Not stated,Fully Furnished,500,2026-09-12,2026-09-19,False,False,False,False
+1603,Clementi,Not stated,Partially Furnished,500,2026-09-12,2026-09-19,False,False,False,True
+1604,Bukit Panjang,Master bedroom with ensuite bath,Partially Furnished,1100,2026-09-04,2026-09-19,False,False,False,False
+1605,Sengkang,Common Room,Partially Furnished,799,2026-08-26,2026-09-19,False,False,False,False
+1606,Punggol,Common Room,Partially Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1607,Ang Mo Kio,Common Room,Fully Furnished,700,2026-09-12,2026-09-19,False,False,False,False
+1608,Woodlands,Common Room,Fully Furnished,800,2026-07-15,2026-09-19,False,False,False,False
+1609,Central Area,Common Room,Fully Furnished,1600,2026-09-12,2026-09-19,False,False,False,False
+1610,Pasir Ris,Common Room,Fully Furnished,550,2026-09-12,2026-09-19,False,False,False,False
+1611,Hougang,Common Room,Fully Furnished,950,2026-09-12,2026-09-19,False,False,False,True
+1612,Woodlands,Common Room,Partially Furnished,1300,2026-09-12,2026-09-19,False,False,False,False
+1613,Bukit Panjang,Not stated,Fully Furnished,800,2026-09-12,2026-09-19,False,False,False,False
+1614,Yishun,Master bedroom with ensuite bath,Fully Furnished,1500,2026-08-23,2026-09-19,False,False,False,False
+1615,Woodlands,Common Room,Partially Furnished,1100,2026-09-12,2026-09-19,False,False,False,False
+1616,Woodlands,Common Room,Fully Furnished,880,2026-08-11,2026-09-19,False,False,False,False
+1617,Bedok,Common Room,Partially Furnished,950,2026-05-07,2026-09-19,False,False,False,False
+1618,Choa Chu Kang,Common Room,Fully Furnished,1000,2026-09-12,2026-09-19,False,False,False,False
+1619,Bedok,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1620,Bukit Batok,Common Room,Partially Furnished,700,2026-09-12,2026-09-19,False,False,False,False
+1621,Jurong East,Common Room,Fully Furnished,1100,2026-07-22,2026-09-19,False,False,False,False
+1622,Tampines,Common Room,Fully Furnished,950,2026-09-12,2026-09-19,False,False,False,False
+1623,Bukit Merah,Common Room,Fully Furnished,1100,2026-09-12,2026-09-19,True,False,False,False
+1624,Clementi,Common Room,Fully Furnished,1000,2026-08-20,2026-09-19,False,False,False,False
+1625,Kallang/Whampoa,Common Room,Fully Furnished,500,2026-09-12,2026-09-19,True,False,False,True
+1626,Toa Payoh,Common Room,Fully Furnished,1000,2026-05-09,2026-09-19,False,False,False,False
+1627,Bukit Batok,Not stated,Fully Furnished,850,2026-09-12,2026-09-19,False,False,False,False
+1628,Clementi,Common Room,Fully Furnished,1000,2026-07-06,2026-09-19,True,False,False,False
+1629,Serangoon,Common Room,Fully Furnished,1000,2026-09-12,2026-09-19,True,False,False,False
+1630,Kallang/Whampoa,Common Room,Fully Furnished,1200,2026-09-12,2026-09-19,True,False,False,False
+1631,Queenstown,Common Room,Fully Furnished,1100,2026-08-13,2026-09-19,False,False,False,False
+1632,Bukit Merah,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,True,False,False,False
+1633,Woodlands,Common Room,Partially Furnished,650,2026-09-12,2026-09-19,False,False,False,False
+1634,Serangoon,Common Room,Fully Furnished,900,2026-08-15,2026-09-19,False,False,False,False
+1635,Tampines,Common Room,Fully Furnished,900,2026-08-09,2026-09-19,False,False,False,True
+1636,Jurong East,Common Room,Fully Furnished,1200,2026-05-19,2026-09-19,False,False,False,False
+1637,Tampines,Common Room,Unfurnished,1300,2026-09-05,2026-09-19,False,False,False,False
+1638,Choa Chu Kang,Common Room,Fully Furnished,1200,2026-06-25,2026-09-19,False,False,False,False
+1639,Bishan,Common Room,Fully Furnished,1400,2026-08-31,2026-09-19,False,False,False,False
+1640,Bukit Panjang,Common Room,Fully Furnished,890,2026-09-12,2026-09-19,False,False,False,False
+1641,Jurong East,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-12,2026-09-19,True,False,False,False
+1642,Woodlands,Common Room,Fully Furnished,700,2026-01-23,2026-09-19,False,False,False,False
+1643,Clementi,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-12,2026-09-19,True,False,False,False
+1644,Kallang/Whampoa,Common Room,Fully Furnished,850,2026-06-08,2026-09-19,False,False,False,False
+1645,Sengkang,Common Room,Partially Furnished,900,2026-08-30,2026-09-19,False,False,False,False
+1646,Tampines,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1647,Jurong East,Master bedroom with ensuite bath,Fully Furnished,1300,2026-08-21,2026-09-19,True,False,False,False
+1648,Tampines,Common Room,Fully Furnished,1200,2026-07-20,2026-09-19,False,False,False,False
+1649,Serangoon,Common Room,Fully Furnished,950,2026-08-26,2026-09-19,False,False,False,False
+1650,Yishun,Not stated,Fully Furnished,900,2026-09-12,2026-09-19,True,False,False,False
+1651,Hougang,Not stated,Fully Furnished,750,2026-09-12,2026-09-19,False,False,False,False
+1652,Geylang,Shared Room,Partially Furnished,450,2026-09-12,2026-09-19,False,False,False,False
+1653,Woodlands,Common Room,Fully Furnished,950,2026-09-12,2026-09-19,False,False,False,False
+1654,Bishan,Master bedroom with ensuite bath,Fully Furnished,1600,2026-07-30,2026-09-19,False,False,False,False
+1655,Bukit Batok,Common Room,Fully Furnished,850,2026-08-24,2026-09-19,False,False,False,False
+1656,Toa Payoh,Common Room,Fully Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1657,Ang Mo Kio,Common Room,Fully Furnished,700,2026-09-12,2026-09-19,False,False,False,False
+1658,Sengkang,Common Room,Fully Furnished,700,2026-09-12,2026-09-19,True,False,False,False
+1659,Hougang,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1660,Jurong East,Common Room,Fully Furnished,1100,2026-07-18,2026-09-19,False,False,False,False
+1661,Toa Payoh,Common Room,Fully Furnished,900,2026-08-12,2026-09-19,False,False,False,False
+1662,Hougang,Common Room,Partially Furnished,700,2026-01-08,2026-09-19,False,False,False,False
+1663,Central Area,Common Room,Fully Furnished,1600,2026-09-12,2026-09-19,False,False,False,False
+1664,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-12,2026-09-19,False,False,False,False
+1665,Woodlands,Shared Room,Fully Furnished,500,2026-07-28,2026-09-19,False,False,False,False
+1666,Bukit Merah,Common Room,Partially Furnished,1300,2026-09-12,2026-09-19,False,False,False,False
+1667,Tampines,Common Room,Fully Furnished,1000,2026-09-02,2026-09-19,False,False,False,False
+1668,Geylang,Common Room,Fully Furnished,1188,2026-06-18,2026-09-19,False,False,False,False
+1669,Bukit Panjang,Common Room,Fully Furnished,700,2026-08-10,2026-09-19,False,False,False,False
+1670,Jurong West,Not stated,Fully Furnished,700,2026-09-12,2026-09-19,False,False,False,False
+1671,Yishun,Common Room,Fully Furnished,1000,2026-09-12,2026-09-19,False,False,False,False
+1672,Bishan,Common Room,Fully Furnished,1050,2026-09-12,2026-09-19,False,False,False,False
+1673,Sengkang,Common Room,Fully Furnished,1000,2026-09-12,2026-09-19,False,False,False,False
+1674,Bukit Batok,Common Room,Partially Furnished,800,2026-08-18,2026-09-19,True,True,False,False
+1675,Bukit Merah,Common Room,Partially Furnished,1100,2026-09-12,2026-09-19,False,False,False,False
+1676,Bukit Batok,Common Room,Partially Furnished,700,2026-01-05,2026-09-19,False,False,False,False
+1677,Bukit Batok,Common Room,Partially Furnished,750,2026-07-28,2026-09-19,False,False,False,False
+1678,Bukit Merah,Common Room,Fully Furnished,1100,2026-09-12,2026-09-19,False,False,False,False
+1679,Clementi,Common Room,Partially Furnished,500,2026-09-12,2026-09-19,False,False,False,False
+1680,Serangoon,Master bedroom with ensuite bath,Partially Furnished,1580,2026-05-06,2026-09-19,False,False,False,False
+1681,Sembawang,Common Room,Fully Furnished,720,2026-07-11,2026-09-19,False,False,False,False
+1682,Queenstown,Not stated,Fully Furnished,1600,2026-09-12,2026-09-19,False,False,False,False
+1683,Bukit Merah,Not stated,Fully Furnished,1500,2026-09-12,2026-09-19,False,False,False,False
+1684,Hougang,Common Room,Fully Furnished,1000,2026-07-15,2026-09-19,False,False,False,False
+1685,Clementi,Not stated,Fully Furnished,1600,2026-09-12,2026-09-19,False,False,False,False
+1686,Sengkang,Common Room,Partially Furnished,1300,2026-08-10,2026-09-19,False,False,False,False
+1687,Queenstown,Common Room,Fully Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1688,Ang Mo Kio,Common Room,Fully Furnished,500,2026-09-12,2026-09-19,False,False,False,False
+1689,Punggol,Common Room,Fully Furnished,950,2026-09-12,2026-09-19,False,False,False,False
+1690,Choa Chu Kang,Common Room,Fully Furnished,1000,2026-06-08,2026-09-19,False,False,False,False
+1691,Serangoon,Common Room,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1692,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-09-12,2026-09-19,True,True,False,False
+1693,Choa Chu Kang,Common Room,Fully Furnished,1100,2026-08-31,2026-09-19,False,False,False,False
+1694,Sengkang,Common Room,Fully Furnished,850,2026-05-24,2026-09-19,False,False,False,False
+1695,Toa Payoh,Common Room,Partially Furnished,900,2026-04-13,2026-09-19,False,False,False,False
+1696,Woodlands,Not stated,Fully Furnished,850,2026-09-12,2026-09-19,False,False,False,True
+1697,Sengkang,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1698,Bukit Merah,Common Room,Fully Furnished,1100,2026-08-16,2026-09-19,False,False,False,True
+1699,Kallang/Whampoa,Common Room,Fully Furnished,700,2026-09-12,2026-09-19,False,False,False,False
+1700,Serangoon,Not stated,Fully Furnished,1800,2026-09-12,2026-09-19,False,False,False,False
+1701,Kallang/Whampoa,Common Room,Fully Furnished,1300,2026-03-17,2026-09-19,False,False,False,False
+1702,Choa Chu Kang,Not stated,Fully Furnished,800,2026-09-12,2026-09-19,False,False,False,False
+1703,Choa Chu Kang,Not stated,Fully Furnished,800,2026-09-12,2026-09-19,False,False,False,False
+1704,Yishun,Common Room,Fully Furnished,900,2026-04-18,2026-09-19,False,False,False,False
+1705,Choa Chu Kang,Common Room,Partially Furnished,800,2026-07-21,2026-09-19,False,False,False,False
+1706,Jurong East,Common Room,Partially Furnished,850,2026-07-28,2026-09-19,False,False,False,False
+1707,Kallang/Whampoa,Common Room,Fully Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1708,Woodlands,Common Room,Fully Furnished,800,2026-09-12,2026-09-19,True,False,False,False
+1709,Jurong West,Not stated,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1710,Bedok,Not stated,Partially Furnished,950,2026-09-12,2026-09-19,False,False,False,False
+1711,Yishun,Common Room,Fully Furnished,950,2026-08-17,2026-09-19,False,False,False,False
+1712,Sengkang,Common Room,Fully Furnished,1000,2026-08-25,2026-09-19,False,False,False,False
+1713,Woodlands,Common Room,Fully Furnished,950,2026-09-12,2026-09-19,False,False,False,False
+1714,Jurong East,Common Room,Fully Furnished,1200,2026-09-12,2026-09-19,False,False,False,False
+1715,Bishan,Common Room,Fully Furnished,1000,2026-07-10,2026-09-19,True,False,False,True
+1716,Woodlands,Common Room,Partially Furnished,750,2026-07-21,2026-09-19,True,False,False,False
+1717,Pasir Ris,Common Room,Fully Furnished,1100,2026-07-29,2026-09-19,False,False,False,False
+1718,Bedok,Common Room,Fully Furnished,1200,2026-02-08,2026-09-19,False,False,False,False
+1719,Bedok,Common Room,Fully Furnished,1350,2026-09-12,2026-09-19,False,False,False,False
+1720,Serangoon,Common Room,Fully Furnished,1000,2026-08-06,2026-09-19,False,False,False,False
+1721,Yishun,Master bedroom with ensuite bath,Fully Furnished,1100,2026-07-06,2026-09-19,False,False,False,False
+1722,Bedok,Not stated,Fully Furnished,470,2026-09-12,2026-09-19,True,False,False,False
+1723,Woodlands,Master bedroom with ensuite bath,Partially Furnished,1400,2026-07-27,2026-09-19,True,False,False,False
+1724,Woodlands,Not stated,Fully Furnished,1500,2026-09-12,2026-09-19,False,False,False,False
+1725,Kallang/Whampoa,Common Room,Partially Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1726,Queenstown,Not stated,Fully Furnished,1000,2026-09-12,2026-09-19,False,False,False,False
+1727,Bishan,Common Room,Partially Furnished,1200,2026-08-05,2026-09-19,False,False,False,False
+1728,Punggol,Not stated,Fully Furnished,900,2026-09-12,2026-09-19,False,False,False,False
+1729,Tampines,Common Room,Fully Furnished,950,2026-09-12,2026-09-19,False,False,False,False
+1730,Clementi,Common Room,Partially Furnished,1200,2026-07-20,2026-09-19,False,False,False,False
+1731,Jurong East,Common Room,Fully Furnished,900,2026-09-04,2026-09-19,False,False,False,False
+1732,Jurong East,Common Room,Partially Furnished,900,2026-07-27,2026-09-19,True,False,False,False
+1733,Bedok,Common Room,Fully Furnished,1000,2026-09-12,2026-09-19,False,False,False,False
+1734,Tampines,Common Room,Fully Furnished,900,2026-07-03,2026-09-19,False,False,False,False
+1735,Clementi,Common Room,Fully Furnished,1250,2026-08-03,2026-09-19,False,False,False,False
+1736,Jurong West,Common Room,Fully Furnished,850,2026-09-12,2026-09-19,False,False,False,False
+1737,Jurong West,Common Room,Fully Furnished,1300,2026-09-12,2026-09-19,False,False,False,False
+1738,Tampines,Common Room,Fully Furnished,1000,2026-07-30,2026-09-19,False,False,False,False
+1739,Toa Payoh,Common Room,Fully Furnished,1600,2026-09-08,2026-09-19,False,False,False,False
+1740,Sembawang,Not stated,Fully Furnished,950,2026-09-11,2026-09-19,False,False,False,False
+1741,Yishun,Common Room,Partially Furnished,750,2026-09-01,2026-09-19,False,False,True,False
+1742,Queenstown,Common Room,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1743,Pasir Ris,Common Room,Fully Furnished,550,2026-09-11,2026-09-19,False,False,False,False
+1744,Bukit Batok,Shared Room,Fully Furnished,500,2026-09-11,2026-09-19,True,False,False,False
+1745,Jurong East,Not stated,Partially Furnished,850,2026-09-11,2026-09-19,True,False,False,False
+1746,Bukit Batok,Not stated,Partially Furnished,800,2026-09-11,2026-09-19,False,True,False,False
+1747,Serangoon,Common Room,Fully Furnished,1200,2026-08-14,2026-09-19,False,False,False,False
+1748,Jurong West,Common Room,Partially Furnished,880,2026-08-25,2026-09-19,False,False,False,False
+1749,Tampines,Common Room,Fully Furnished,900,2026-08-19,2026-09-19,False,False,False,False
+1750,Yishun,Master bedroom with ensuite bath,Fully Furnished,1300,2026-07-10,2026-09-19,False,False,False,False
+1751,Woodlands,Master bedroom with ensuite bath,Fully Furnished,1600,2026-07-14,2026-09-19,False,False,False,False
+1752,Jurong West,Common Room,Partially Furnished,950,2026-09-11,2026-09-19,False,False,False,False
+1753,Pasir Ris,Common Room,Fully Furnished,850,2026-08-16,2026-09-19,True,False,False,False
+1754,Choa Chu Kang,Master bedroom with ensuite bath,Partially Furnished,3000,2026-09-03,2026-09-19,False,False,False,False
+1755,Sengkang,Common Room,Fully Furnished,1100,2026-09-07,2026-09-19,False,False,False,False
+1756,Yishun,Master bedroom with ensuite bath,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1757,Tampines,Common Room,Fully Furnished,980,2026-06-24,2026-09-19,False,False,False,False
+1758,Jurong West,Master bedroom with ensuite bath,Partially Furnished,500,2026-07-09,2026-09-19,False,False,False,False
+1759,Central Area,Common Room,Fully Furnished,1600,2026-09-11,2026-09-19,False,False,False,True
+1760,Sengkang,Common Room,Fully Furnished,700,2026-09-11,2026-09-19,False,False,False,False
+1761,Sengkang,Not stated,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1762,Clementi,Common Room,Fully Furnished,1100,2026-02-10,2026-09-19,False,False,False,False
+1763,Bukit Panjang,Not stated,Fully Furnished,800,2026-09-11,2026-09-19,False,False,False,False
+1764,Kallang/Whampoa,Common Room,Partially Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1765,Jurong East,Common Room,Fully Furnished,1100,2026-09-11,2026-09-19,False,False,False,False
+1766,Pasir Ris,Not stated,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1767,Bukit Panjang,Common Room,Fully Furnished,880,2026-09-11,2026-09-19,False,False,False,False
+1768,Tampines,Shared Room,Fully Furnished,500,2026-08-24,2026-09-19,False,False,False,False
+1769,Hougang,Not stated,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1770,Jurong East,Common Room,Partially Furnished,780,2026-09-11,2026-09-19,False,True,False,False
+1771,Serangoon,Not stated,Fully Furnished,1050,2026-09-11,2026-09-19,False,False,False,False
+1772,Choa Chu Kang,Common Room,Fully Furnished,750,2026-09-11,2026-09-19,False,False,False,False
+1773,Punggol,Common Room,Fully Furnished,900,2026-05-21,2026-09-19,False,False,False,False
+1774,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-08-17,2026-09-19,False,False,False,False
+1775,Woodlands,Common Room,Fully Furnished,950,2026-08-17,2026-09-19,False,False,False,False
+1776,Jurong West,Common Room,Fully Furnished,1200,2026-08-17,2026-09-19,False,False,False,False
+1777,Sengkang,Not stated,Fully Furnished,950,2026-09-11,2026-09-19,False,False,False,False
+1778,Geylang,Common Room,Fully Furnished,1150,2026-09-11,2026-09-19,False,False,False,False
+1779,Bukit Panjang,Common Room,Fully Furnished,900,2026-07-29,2026-09-19,False,False,False,False
+1780,Bukit Batok,Common Room,Fully Furnished,849,2026-09-11,2026-09-19,False,False,False,True
+1781,Clementi,Common Room,Fully Furnished,1099,2026-09-11,2026-09-19,False,False,False,False
+1782,Bukit Batok,Common Room,Fully Furnished,450,2026-09-11,2026-09-19,False,False,False,False
+1783,Bukit Batok,Shared Room,Fully Furnished,500,2026-05-21,2026-09-19,False,False,False,False
+1784,Toa Payoh,Common Room,Fully Furnished,600,2026-05-21,2026-09-19,True,False,False,False
+1785,Punggol,Master bedroom with ensuite bath,Fully Furnished,1500,2026-09-11,2026-09-19,False,False,False,False
+1786,Sembawang,Common Room,Fully Furnished,750,2026-09-09,2026-09-19,False,False,False,False
+1787,Tampines,Common Room,Fully Furnished,1100,2026-09-11,2026-09-19,False,False,False,False
+1788,Choa Chu Kang,Common Room,Fully Furnished,800,2026-08-17,2026-09-19,False,False,False,False
+1789,Jurong West,Common Room,Fully Furnished,800,2026-08-12,2026-09-19,False,False,False,False
+1790,Toa Payoh,Common Room,Fully Furnished,800,2026-09-11,2026-09-19,False,False,False,False
+1791,Hougang,Common Room,Partially Furnished,850,2026-09-03,2026-09-19,False,False,False,False
+1792,Yishun,Common Room,Fully Furnished,850,2026-04-19,2026-09-19,False,False,False,False
+1793,Kallang/Whampoa,Common Room,Partially Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1794,Tampines,Common Room,Fully Furnished,950,2026-05-22,2026-09-19,False,False,False,False
+1795,Jurong West,Not stated,Partially Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1796,Serangoon,Master bedroom with ensuite bath,Partially Furnished,1580,2026-06-24,2026-09-19,False,False,False,False
+1797,Woodlands,Common Room,Partially Furnished,900,2026-09-11,2026-09-19,False,False,False,True
+1798,Clementi,Common Room,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1799,Choa Chu Kang,Common Room,Fully Furnished,750,2026-09-11,2026-09-19,False,False,False,False
+1800,Pasir Ris,Master bedroom with ensuite bath,Fully Furnished,1300,2026-06-10,2026-09-19,False,False,False,False
+1801,Central Area,Common Room,Fully Furnished,1100,2026-07-28,2026-09-19,False,False,False,False
+1802,Jurong West,Common Room,Fully Furnished,850,2026-09-11,2026-09-19,True,False,False,False
+1803,Bedok,Not stated,Fully Furnished,950,2026-09-11,2026-09-19,True,False,False,False
+1804,Woodlands,Not stated,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1805,Central Area,Common Room,Fully Furnished,1380,2026-09-11,2026-09-19,True,False,False,False
+1806,Yishun,Common Room,Partially Furnished,800,2026-08-13,2026-09-19,False,False,False,False
+1807,Yishun,Master bedroom with ensuite bath,Fully Furnished,1100,2026-08-09,2026-09-19,False,False,False,False
+1808,Yishun,Not stated,Fully Furnished,700,2026-09-11,2026-09-19,False,False,False,False
+1809,Jurong West,Common Room,Fully Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1810,Jurong West,Shared Room,Fully Furnished,600,2026-09-11,2026-09-19,True,True,False,False
+1811,Ang Mo Kio,Common Room,Fully Furnished,1100,2026-07-07,2026-09-19,False,False,False,False
+1812,Tampines,Common Room,Fully Furnished,1000,2026-07-07,2026-09-19,False,False,False,False
+1813,Bukit Panjang,Not stated,Fully Furnished,750,2026-09-11,2026-09-19,False,False,False,False
+1814,Yishun,Not stated,Fully Furnished,700,2026-09-11,2026-09-19,False,False,False,False
+1815,Yishun,Common Room,Fully Furnished,800,2026-08-02,2026-09-19,False,False,False,False
+1816,Hougang,Common Room,Fully Furnished,850,2026-07-04,2026-09-19,False,False,False,False
+1817,Sembawang,Not stated,Fully Furnished,800,2026-09-11,2026-09-19,False,False,False,False
+1818,Yishun,Shared Room,Fully Furnished,450,2026-08-18,2026-09-19,False,False,False,False
+1819,Queenstown,Common Room,Partially Furnished,1300,2026-03-03,2026-09-19,False,False,False,False
+1820,Hougang,Master bedroom with ensuite bath,Fully Furnished,1400,2026-09-11,2026-09-19,False,False,False,False
+1821,Ang Mo Kio,Common Room,Fully Furnished,1100,2026-06-23,2026-09-19,False,False,False,False
+1822,Woodlands,Common Room,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1823,Woodlands,Common Room,Fully Furnished,800,2026-09-11,2026-09-19,False,False,False,False
+1824,Woodlands,Master bedroom with ensuite bath,Partially Furnished,1300,2026-09-11,2026-09-19,False,False,False,False
+1825,Punggol,Common Room,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1826,Geylang,Common Room,Partially Furnished,1000,2026-07-17,2026-09-19,False,False,False,False
+1827,Sengkang,Common Room,Partially Furnished,550,2026-09-11,2026-09-19,False,False,False,False
+1828,Yishun,Common Room,Fully Furnished,750,2026-03-09,2026-09-19,False,False,False,False
+1829,Pasir Ris,Master bedroom with ensuite bath,Fully Furnished,1250,2026-07-18,2026-09-19,False,False,False,False
+1830,Sembawang,Common Room,Fully Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1831,Tampines,Master bedroom with ensuite bath,Fully Furnished,1200,2026-07-28,2026-09-19,False,False,False,True
+1832,Toa Payoh,Common Room,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1833,Tampines,Common Room,Fully Furnished,1200,2026-09-07,2026-09-19,False,False,False,False
+1834,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-08-09,2026-09-19,False,False,False,False
+1835,Hougang,Common Room,Fully Furnished,900,2026-01-22,2026-09-19,False,False,False,False
+1836,Sengkang,Common Room,Fully Furnished,900,2026-08-31,2026-09-19,False,False,False,False
+1837,Tampines,Not stated,Fully Furnished,800,2026-09-11,2026-09-19,False,False,False,False
+1838,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-07-27,2026-09-19,False,False,False,False
+1839,Punggol,Common Room,Fully Furnished,650,2026-02-21,2026-09-19,False,False,False,False
+1840,Bukit Merah,Common Room,Fully Furnished,1200,2026-06-25,2026-09-19,False,False,False,False
+1841,Serangoon,Not stated,Fully Furnished,1200,2026-09-11,2026-09-19,False,True,False,False
+1842,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-07,2026-09-19,False,False,False,False
+1843,Sembawang,Common Room,Partially Furnished,750,2026-09-11,2026-09-19,False,False,False,False
+1844,Sengkang,Common Room,Partially Furnished,850,2026-09-11,2026-09-19,False,False,False,False
+1845,Toa Payoh,Common Room,Fully Furnished,800,2026-09-11,2026-09-19,False,False,False,False
+1846,Punggol,Common Room,Fully Furnished,850,2026-09-11,2026-09-19,False,False,False,False
+1847,Sembawang,Common Room,Fully Furnished,900,2026-08-15,2026-09-19,False,False,False,False
+1848,Woodlands,Master bedroom with ensuite bath,Fully Furnished,1100,2026-09-11,2026-09-19,False,False,False,False
+1849,Bukit Panjang,Common Room,Fully Furnished,850,2026-09-11,2026-09-19,False,False,False,False
+1850,Pasir Ris,Common Room,Fully Furnished,1400,2026-09-11,2026-09-19,False,False,True,False
+1851,Choa Chu Kang,Common Room,Fully Furnished,850,2026-03-28,2026-09-19,False,False,False,False
+1852,Clementi,Common Room,Fully Furnished,1800,2026-09-11,2026-09-19,False,False,False,False
+1853,Yishun,Common Room,Fully Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1854,Bukit Merah,Not stated,Fully Furnished,1300,2026-09-11,2026-09-19,False,False,False,False
+1855,Kallang/Whampoa,Common Room,Fully Furnished,980,2026-08-11,2026-09-19,False,False,False,False
+1856,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1750,2026-07-27,2026-09-19,False,False,False,False
+1857,Jurong West,Common Room,Fully Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1858,Queenstown,Common Room,Fully Furnished,1200,2026-07-03,2026-09-19,False,False,False,False
+1859,Central Area,Common Room,Fully Furnished,1450,2026-06-05,2026-09-19,True,False,False,False
+1860,Sengkang,Common Room,Partially Furnished,1500,2026-09-11,2026-09-19,False,False,False,False
+1861,Sengkang,Common Room,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1862,Tampines,Common Room,Partially Furnished,1100,2026-05-15,2026-09-19,False,False,False,False
+1863,Clementi,Master bedroom with ensuite bath,Partially Furnished,1700,2026-09-02,2026-09-19,False,False,False,False
+1864,Clementi,Common Room,Partially Furnished,1300,2026-09-02,2026-09-19,False,False,False,False
+1865,Tampines,Common Room,Fully Furnished,950,2026-09-11,2026-09-19,False,False,False,False
+1866,Tampines,Not stated,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1867,Choa Chu Kang,Not stated,Fully Furnished,800,2026-09-11,2026-09-19,False,False,False,False
+1868,Bukit Merah,Master bedroom with ensuite bath,Fully Furnished,1950,2026-07-27,2026-09-19,False,False,False,False
+1869,Sengkang,Common Room,Partially Furnished,1000,2026-08-13,2026-09-19,False,False,False,False
+1870,Jurong West,Not stated,Partially Furnished,1600,2026-09-11,2026-09-19,False,False,False,False
+1871,Woodlands,Not stated,,900,2026-09-11,2026-09-19,False,False,False,False
+1872,Woodlands,Common Room,Fully Furnished,800,2026-09-11,2026-09-19,True,False,False,False
+1873,Yishun,Master bedroom with ensuite bath,Partially Furnished,1300,2026-08-12,2026-09-19,False,False,False,False
+1874,Yishun,Common Room,Partially Furnished,800,2026-08-12,2026-09-19,False,False,False,False
+1875,Yishun,Common Room,Partially Furnished,750,2026-08-14,2026-09-19,False,False,False,False
+1876,Tampines,Common Room,Fully Furnished,1000,2026-07-30,2026-09-19,True,False,False,False
+1877,Bedok,Common Room,Partially Furnished,900,2026-06-23,2026-09-19,True,False,False,False
+1878,Ang Mo Kio,Common Room,Fully Furnished,850,2026-09-11,2026-09-19,False,False,False,False
+1879,Bukit Batok,Common Room,Fully Furnished,1000,2026-04-15,2026-09-19,False,False,False,False
+1880,Tampines,Common Room,Partially Furnished,900,2026-09-11,2026-09-19,True,False,False,False
+1881,Kallang/Whampoa,Common Room,Fully Furnished,1000,2026-09-11,2026-09-19,True,False,False,False
+1882,Hougang,Common Room,Partially Furnished,800,2026-09-11,2026-09-19,False,False,False,False
+1883,Hougang,Common Room,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1884,Jurong West,Common Room,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1885,Ang Mo Kio,Common Room,Fully Furnished,850,2026-09-11,2026-09-19,False,False,False,False
+1886,Jurong West,Common Room,Fully Furnished,1300,2026-09-11,2026-09-19,False,False,False,False
+1887,Ang Mo Kio,Common Room,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1888,Jurong East,Master bedroom with ensuite bath,Partially Furnished,1400,2026-08-06,2026-09-19,True,False,False,False
+1889,Punggol,Common Room,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1890,Sengkang,Common Room,Fully Furnished,850,2026-09-11,2026-09-19,False,False,False,True
+1891,Pasir Ris,Not stated,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1892,Tampines,Common Room,Fully Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1893,Sengkang,Not stated,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1894,Jurong West,Common Room,Partially Furnished,950,2026-08-28,2026-09-19,False,False,False,False
+1895,Ang Mo Kio,Not stated,Fully Furnished,900,2026-09-11,2026-09-19,True,False,False,False
+1896,Hougang,Not stated,Fully Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1897,Queenstown,Common Room,Fully Furnished,1350,2026-09-11,2026-09-19,False,False,False,False
+1898,Tampines,Common Room,Fully Furnished,1100,2026-07-14,2026-09-19,False,False,False,False
+1899,Bukit Batok,Common Room,Fully Furnished,900,2026-07-17,2026-09-19,False,False,False,False
+1900,Tampines,Common Room,Partially Furnished,1000,2026-09-11,2026-09-19,True,False,False,False
+1901,Yishun,Master bedroom with ensuite bath,Fully Furnished,1100,2026-08-05,2026-09-19,False,False,False,False
+1902,Bedok,Master bedroom with ensuite bath,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1903,Punggol,Common Room,Fully Furnished,899,2026-08-24,2026-09-19,False,False,False,False
+1904,Choa Chu Kang,Common Room,Fully Furnished,700,2026-09-08,2026-09-19,False,False,False,False
+1905,Sembawang,Common Room,Fully Furnished,950,2026-07-31,2026-09-19,False,False,False,False
+1906,Sengkang,Master bedroom with ensuite bath,Partially Furnished,1100,2026-06-04,2026-09-19,False,False,False,False
+1907,Jurong West,Shared Room,Partially Furnished,500,2026-09-11,2026-09-19,True,False,False,False
+1908,Tampines,Master bedroom with ensuite bath,Fully Furnished,1200,2026-08-28,2026-09-19,False,False,False,False
+1909,Tampines,Not stated,Fully Furnished,850,2026-09-11,2026-09-19,False,True,False,False
+1910,Sengkang,Common Room,Fully Furnished,850,2026-09-11,2026-09-19,False,False,False,False
+1911,Yishun,Common Room,Fully Furnished,850,2026-07-17,2026-09-19,False,False,False,False
+1912,Toa Payoh,Common Room,Fully Furnished,850,2026-07-29,2026-09-19,False,False,False,False
+1913,Hougang,Not stated,Fully Furnished,1100,2026-09-11,2026-09-19,False,False,False,False
+1914,Yishun,Common Room,Fully Furnished,800,2026-08-18,2026-09-19,False,False,False,False
+1915,Jurong West,Common Room,Partially Furnished,750,2026-08-19,2026-09-19,False,False,False,False
+1916,Woodlands,Common Room,Fully Furnished,750,2026-08-19,2026-09-19,False,False,False,False
+1917,Jurong East,Common Room,Fully Furnished,750,2026-08-19,2026-09-19,False,False,False,False
+1918,Sembawang,Common Room,Partially Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1919,Yishun,Common Room,Fully Furnished,700,2026-07-13,2026-09-19,False,False,False,False
+1920,Sembawang,Not stated,,800,2026-09-11,2026-09-19,False,False,False,False
+1921,Yishun,Common Room,Fully Furnished,850,2026-09-04,2026-09-19,False,True,False,True
+1922,Ang Mo Kio,Not stated,Fully Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1923,Toa Payoh,Not stated,Partially Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1924,Serangoon,Common Room,Fully Furnished,1000,2026-07-14,2026-09-19,False,False,False,False
+1925,Bukit Panjang,Master bedroom with ensuite bath,Unfurnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1926,Yishun,Common Room,Fully Furnished,700,2026-09-11,2026-09-19,True,False,False,False
+1927,Bukit Merah,Common Room,Fully Furnished,1500,2026-09-01,2026-09-19,False,False,False,False
+1928,Sengkang,Not stated,Fully Furnished,1200,2026-09-11,2026-09-19,False,False,False,False
+1929,Kallang/Whampoa,Common Room,Fully Furnished,1400,2026-09-11,2026-09-19,False,False,False,False
+1930,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-09-11,2026-09-19,False,True,False,False
+1931,Ang Mo Kio,Common Room,Fully Furnished,850,2026-03-16,2026-09-19,False,False,False,False
+1932,Bukit Merah,Common Room,Fully Furnished,1300,2026-09-11,2026-09-19,False,False,False,False
+1933,Pasir Ris,Common Room,Fully Furnished,1000,2026-06-05,2026-09-19,False,False,False,False
+1934,Pasir Ris,Common Room,Partially Furnished,950,2025-12-14,2026-09-19,False,False,False,False
+1935,Sengkang,Common Room,Fully Furnished,950,2026-09-11,2026-09-19,False,False,False,False
+1936,Tampines,Common Room,Partially Furnished,850,2026-09-11,2026-09-19,False,False,False,False
+1937,Jurong West,Common Room,Fully Furnished,1000,2026-09-11,2026-09-19,False,False,False,False
+1938,Toa Payoh,Common Room,Fully Furnished,1000,2026-05-31,2026-09-19,False,False,False,False
+1939,Kallang/Whampoa,Common Room,Partially Furnished,1200,2026-08-09,2026-09-19,False,False,False,False
+1940,Ang Mo Kio,Common Room,Fully Furnished,1200,2026-09-07,2026-09-19,False,False,False,False
+1941,Kallang/Whampoa,Common Room,Fully Furnished,1400,2026-09-11,2026-09-19,False,False,False,False
+1942,Jurong East,Common Room,Fully Furnished,1250,2026-07-26,2026-09-19,False,False,False,False
+1943,Sengkang,Common Room,Fully Furnished,500,2026-06-06,2026-09-19,False,False,False,False
+1944,Geylang,Common Room,Fully Furnished,1400,2026-09-11,2026-09-19,False,False,False,False
+1945,Hougang,Common Room,Fully Furnished,900,2026-09-11,2026-09-19,False,False,False,False
+1946,Ang Mo Kio,Master bedroom with ensuite bath,Fully Furnished,1300,2026-09-11,2026-09-19,False,False,False,False
+1947,Bishan,Master bedroom with ensuite bath,Fully Furnished,1500,2026-08-01,2026-09-19,False,False,False,False
+1948,Hougang,Common Room,Fully Furnished,900,2026-07-03,2026-09-19,False,False,False,False
+1949,Punggol,Master bedroom with ensuite bath,Fully Furnished,900,2026-09-11,2026-09-19,True,False,False,False
+1950,Sembawang,Common Room,Fully Furnished,850,2026-07-20,2026-09-19,False,False,False,False
+1951,Punggol,Not stated,Fully Furnished,850,2026-09-11,2026-09-19,False,False,False,False
+1952,Clementi,Common Room,Fully Furnished,900,2026-09-01,2026-09-19,False,False,False,False
+1953,Sengkang,Common Room,Fully Furnished,850,2026-07-13,2026-09-19,False,False,False,False
+1954,Bukit Panjang,Common Room,Fully Furnished,900,2025-11-25,2026-09-19,False,False,False,False
+1955,Woodlands,Common Room,Partially Furnished,900,2026-09-10,2026-09-19,False,False,False,False
+1956,Yishun,Common Room,Partially Furnished,950,2026-09-10,2026-09-19,False,False,False,False
+1957,Hougang,Common Room,Fully Furnished,800,2026-09-04,2026-09-19,False,False,False,False
+1958,Jurong East,Common Room,Fully Furnished,850,2026-09-10,2026-09-19,False,False,False,False
+1959,Punggol,Common Room,Fully Furnished,650,2026-07-15,2026-09-19,False,False,False,False
+1960,Jurong West,Common Room,Fully Furnished,1000,2026-09-10,2026-09-19,False,False,False,False
+1961,Kallang/Whampoa,Common Room,Fully Furnished,900,2026-09-10,2026-09-19,False,False,False,False
+1962,Sengkang,Common Room,Fully Furnished,750,2026-09-10,2026-09-19,False,False,False,False
+1963,Toa Payoh,Common Room,Fully Furnished,1000,2026-09-10,2026-09-19,False,False,False,False
+1964,Punggol,Common Room,Fully Furnished,800,2026-08-02,2026-09-19,False,False,False,False
+1965,Yishun,Master bedroom with ensuite bath,Fully Furnished,1400,2026-09-10,2026-09-19,False,False,False,False
+1966,Bukit Merah,Common Room,Fully Furnished,1400,2026-09-10,2026-09-19,False,False,False,False
+1967,Toa Payoh,Master bedroom with ensuite bath,Fully Furnished,1900,2026-06-27,2026-09-19,False,False,False,False
+1968,Pasir Ris,Common Room,Fully Furnished,800,2026-07-09,2026-09-19,False,False,False,False
+1969,Woodlands,Common Room,Fully Furnished,650,2026-07-09,2026-09-19,False,False,False,False
+1970,Jurong West,Common Room,Fully Furnished,800,2026-09-10,2026-09-19,True,False,False,False
+1971,Jurong West,Common Room,Fully Furnished,1000,2026-07-12,2026-09-19,False,False,False,False
+1972,Jurong West,Common Room,Fully Furnished,880,2026-09-10,2026-09-19,True,False,False,False
+1973,Yishun,Not stated,Fully Furnished,850,2026-09-10,2026-09-19,False,False,False,False
+1974,Bukit Batok,Not stated,Fully Furnished,700,2026-09-10,2026-09-19,False,False,False,False
+1975,Choa Chu Kang,Common Room,Fully Furnished,850,2026-09-10,2026-09-19,False,False,False,False
+1976,Choa Chu Kang,Common Room,Fully Furnished,900,2026-09-10,2026-09-19,False,False,False,True
+1977,Punggol,Common Room,Fully Furnished,950,2026-05-28,2026-09-19,False,False,False,False
+1978,Jurong West,Master bedroom with ensuite bath,Fully Furnished,1400,2026-09-10,2026-09-19,False,False,False,False
+1979,Bukit Merah,Common Room,Partially Furnished,1000,2026-09-10,2026-09-19,False,False,False,False
+1980,Bukit Merah,Common Room,Fully Furnished,1200,2026-09-10,2026-09-19,False,False,False,False
+1981,Sembawang,Common Room,Fully Furnished,950,2026-02-20,2026-09-19,False,False,False,False
+1982,Jurong East,Not stated,Fully Furnished,1000,2026-09-10,2026-09-19,False,False,False,False
+1983,Jurong East,Master bedroom with ensuite bath,Fully Furnished,2000,2026-08-03,2026-09-19,False,False,False,False
+1984,Woodlands,Master bedroom with ensuite bath,Fully Furnished,1250,2026-05-25,2026-09-19,False,False,False,False
+1985,Choa Chu Kang,Common Room,Fully Furnished,800,2026-05-25,2026-09-19,False,False,False,False
+1986,Sengkang,Common Room,Partially Furnished,900,2026-06-12,2026-09-19,False,False,False,False
+1987,Tampines,Common Room,Fully Furnished,1200,2026-09-10,2026-09-19,False,False,False,False
+1988,Jurong West,Not stated,Fully Furnished,1000,2026-09-10,2026-09-19,False,False,False,False
+1989,Woodlands,Common Room,Partially Furnished,850,2026-09-06,2026-09-19,False,False,False,False
+1990,Yishun,Not stated,Fully Furnished,1050,2026-09-10,2026-09-19,False,False,False,False
+1991,Choa Chu Kang,Common Room,Fully Furnished,900,2026-08-30,2026-09-19,False,False,False,False
+1992,Tampines,Not stated,Fully Furnished,800,2026-09-10,2026-09-19,False,False,False,False
+1993,Pasir Ris,Common Room,Fully Furnished,1000,2026-09-10,2026-09-19,False,False,False,False
+1994,Pasir Ris,Shared Room,Fully Furnished,550,2026-02-27,2026-09-19,False,False,False,False
+1995,Sembawang,Common Room,Fully Furnished,800,2026-09-03,2026-09-19,False,False,False,False
+1996,Yishun,Common Room,Fully Furnished,800,2026-09-10,2026-09-19,True,False,False,True
+1997,Serangoon,Common Room,Fully Furnished,900,2026-07-26,2026-09-19,False,False,False,False
+1998,Kallang/Whampoa,Common Room,Fully Furnished,850,2026-09-10,2026-09-19,False,False,False,False
+1999,Sembawang,Common Room,Fully Furnished,1000,2026-09-10,2026-09-19,False,False,False,False
+2000,Yishun,Not stated,Fully Furnished,650,2026-09-10,2026-09-19,False,False,False,False
