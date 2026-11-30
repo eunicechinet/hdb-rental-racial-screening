@@ -1,6 +1,4 @@
-# Screened Out
-
-**Regardless of race, language or religion? Not in the rental market.**
+# Regardless of race, language or religion? Not in the rental market.
 
 ### [Read the story →](https://eunicechinet.github.io/hdb-rental-racial-screening/)
 
