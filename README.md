@@ -3,7 +3,8 @@
 ### [Read the story →](https://eunicechinet.github.io/hdb-rental-racial-screening/)
 
 By **Eunice Chin** and **Foo Ying Qi**
-NTU Wee Kim Wee School of Communication and Information (WKWSCI), Advanced Photojournalism
+
+Written for CS4023 Advanced Photojournalism, NTU Wee Kim Wee School of Communication and Information (WKWSCI)
 
 ---
 
